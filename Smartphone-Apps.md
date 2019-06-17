@@ -17,3 +17,5 @@ The patient24 smartphone apps for iOS and Android act as a base station for the 
 #### 5. "Quiet Mode" for patients
 * App functionality is hidden from the patient
 * Simple screen containing an SOS button that contacts the carer
+
+#### 6. (pending) Transmit data to the NHS databases 
