@@ -1,5 +1,5 @@
 ## Functional Overview
-The patient24 smartphone apps act as a base station for the wearable. The app has several key features.
+The patient24 smartphone apps for iOS and Android act as a base station for the wearable. The app has several key features.
 
 #### 1. Displaying live sensor data 
 * Includes a live graph
