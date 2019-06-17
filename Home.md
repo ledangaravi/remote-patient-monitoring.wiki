@@ -7,8 +7,8 @@ Welcome to the Patient24 wiki.
 ## collapsable table of contents TEST
 <details><summary>Embedded Software</summary>
 
-   * [Heart Rate Sensor](www.google.com)
-   * [Blood Oxygen Sensor](www.google.com)
+   * [blablabla i have expanded](www.google.com)
+   * [blablabla i am a link](www.google.com)
 
 </details>
 
