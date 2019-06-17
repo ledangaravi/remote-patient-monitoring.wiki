@@ -1,0 +1,19 @@
+## Functional Overview
+The patient24 smartphone apps act as a base station for the wearable. The app has several key features.
+
+#### 1. Displaying live sensor data 
+* Includes a live graph
+
+#### 2. Connects to the wearable
+* Connection is established using Bluetooth Low Energy (BLE)
+
+#### 3. Generates and displays alerts
+* Using "dumb" thresholds
+* Using anomaly detection models
+
+#### 4. Transmits alerts to carers or loved ones
+* Phone number can be specified on settings page
+
+#### 5. "Quiet Mode" for patients
+* App functionality is hidden from the patient
+* Simple screen containing an SOS button that contacts the carer
