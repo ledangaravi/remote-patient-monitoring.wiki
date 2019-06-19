@@ -16,7 +16,9 @@ Welcome to the Patient24 wiki.
 
 <details><summary>Hardware</summary>
 
-### [Hardware Design](hardware)
+### [Strap Design](Strap)
+
+### [Electronic Hardware Design](Electronic-Hardware)
    * [Power Board](hardware#power-board)
    * [Sensor Board](hardware#sensor-board)
 
