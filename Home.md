@@ -16,9 +16,9 @@ Welcome to the Patient24 wiki.
 
 <details><summary>Hardware</summary>
 
-### [Hardware Design](link.to.hardware)
-   * [Power Board](link.to.pwrboard)
-   * [Sensor Board](link.to.sensorboard)
+### [Hardware Design](hardware)
+   * [Power Board](hardware#power-board)
+   * [Sensor Board](hardware#sensor-board)
 
 ### [Assembly and testing](assembly.and.testing)
    * [Assembly](link.to.assembly)
