@@ -15,9 +15,11 @@ Welcome to the Patient24 wiki.
 ## Table of Contents
 
 <details><summary>Hardware</summary>
+
 ### [Hardware Design](link.to.hardware)
    * [Power Board](link.to.pwrboard)
    * [Sensor Board](link.to.sensorboard)
+
 ### [Assembly and testing](assembly and testing)
    * [Assembly](link.to.assembly)
    * [Testing](link.to.testing)
@@ -25,10 +27,12 @@ Welcome to the Patient24 wiki.
 </details>
 
 <details><summary>Embedded Software</summary>
+
 ### Core Software
    * [Power management](link.to.pwrmgt)
    * [BLE](link.to.ble)
    * [NFC](link.to.nfc)
+
 ### Peripheral drivers
    * [BH1792GLC](link.to.bh)
    * [MAX86141](link.to.max)
