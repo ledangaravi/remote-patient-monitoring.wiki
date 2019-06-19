@@ -1,3 +1,0 @@
-# Power Board
-
-# Sensor Board
