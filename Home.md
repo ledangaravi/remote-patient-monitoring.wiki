@@ -20,7 +20,7 @@ Welcome to the Patient24 wiki.
    * [Power Board](link.to.pwrboard)
    * [Sensor Board](link.to.sensorboard)
 
-### [Assembly and testing](assembly and testing)
+### [Assembly and testing](assembly.and.testing)
    * [Assembly](link.to.assembly)
    * [Testing](link.to.testing)
 
@@ -34,10 +34,10 @@ Welcome to the Patient24 wiki.
    * [NFC](link.to.nfc)
 
 ### Peripheral drivers
-   * [BH1792GLC](link.to.bh)
-   * [MAX86141](link.to.max)
-   * [LSM6DSL](link.to.imu)
-   * [MAX17048](link.to.gauge)
+   * [BH1792GLC - Green light PPG](link.to.bh)
+   * [MAX86141 - IR PPG](link.to.max)
+   * [LSM6DSL - IMU](link.to.imu)
+   * [MAX17048 - Battery Gauge](link.to.gauge)
 
 </details>
 
