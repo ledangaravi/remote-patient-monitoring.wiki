@@ -12,11 +12,28 @@ Welcome to the Patient24 wiki.
 * Detailed and well organised enabling engineer to recall activities , and be of use as evidence in any potential legal dispute or exchange with 3rd party
 
 
-## collapsable table of contents TEST
-<details><summary>Embedded Software</summary>
+## Table of Contents
 
-   * [blablabla i have expanded](www.google.com)
-   * [blablabla i am a link](www.google.com)
+<details><summary>Hardware</summary>
+### [Hardware Design](link.to.hardware)
+   * [Power Board](link.to.pwrboard)
+   * [Sensor Board](link.to.sensorboard)
+### [Assembly and testing](assembly and testing)
+   * [Assembly](link.to.assembly)
+   * [Testing](link.to.testing)
+
+</details>
+
+<details><summary>Embedded Software</summary>
+### Core Software
+   * [Power management](link.to.pwrmgt)
+   * [BLE](link.to.ble)
+   * [NFC](link.to.nfc)
+### Peripheral drivers
+   * [BH1792GLC](link.to.bh)
+   * [MAX86141](link.to.max)
+   * [LSM6DSL](link.to.imu)
+   * [MAX17048](link.to.gauge)
 
 </details>
 
