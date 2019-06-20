@@ -54,8 +54,10 @@ Where product refers to an array that contains all the measurements (services) t
 
 Moreover, this class is linked to the other classes (pages) by having a menu button with a function that creates and presents an object of the menu class called MenuViewController.swift. This happens as shown below:
 ````swift 
+   @objc func menuItemTapped(sender: Any) {
     let menu:MenuViewController = UIStoryboard(name: "Main", bundle: nil).instantiateViewController(withIdentifier: "menu") as! MenuViewController
     self.present(menu, animated: false, completion: nil)
+}
 ````
 Hence if the button is tapped, a MenuViewController appears on screen. The purpose of this class is to be a method of navigating between all the pages. It contains a similar viewdidload() to the HomeViewController where all the design features are initiated. The rest of the code for this class is effectively buttons that present the rest of the pages, each one with a customised transition animation. As an example, the following is the presentation (instantiation) of the “Quiet mode” page that transitions from right to left:
 ````swift 
