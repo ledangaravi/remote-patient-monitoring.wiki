@@ -1,4 +1,4 @@
-The electronic hardware was broken down into two parts: a power board and a sensor board. There are multiple reasons for this design choice stemming from our objectives set out in the introduction: small area and cost effectiveness. By distributing the electronics across the strap we have successfully avoided an increase in width making the bracelet more comfortable for the user. An alternative solution to this would have been using High Density Interconnect technology and multilayer boards but we have opted against this option as this would have increased costs by 40%[[1]](#hdi_cost). Furthermore the separation between power and sensor modules was chosen to minimise the number of wires going from one board to the other.
+The electronic hardware was broken down into two parts: a power board and a sensor board. There are multiple reasons for this design choice stemming from the objectives set out in the introduction: small area and cost effectiveness. By distributing the electronics across the strap an increase in width have been successfully avoided making the bracelet more comfortable for the user. An alternative solution to this would have been using High Density Interconnect technology and multilayer boards but this option would have increased costs by 40%[[1]](#hdi_cost). Furthermore the separation between power and sensor modules was chosen to minimise the number of wires going from one board to the other.
 
 
 # Power Board
@@ -7,12 +7,22 @@ The power board was broken down into 3 parts: charging unit, energy harvesting u
 
 ## Charging Unit
 
+
+
 ## Energy Harvesting Unit
 
+The energy harvesting unit(EHU) consists of two parts: a Peltier module with a heatsink and a power management unit(PMU). The Peltier module and the heatsink were chosen for their size(15x15mm) which makes them practical for wearable use. The energy harvesting unit was based on the ADP5092[[3]](#ADP5092) IC from Analog Devices. This IC was chosen because of its superior startup characteristics and the fact that it is optimised for extremely low power use. The main criteria was to be able to self-start the energy harvesting circuitry from input powers as low as 20 µW as well as to maintain high conversion efficiency. The ADP5092 can go through cold start from input power levels as low as 6 µW and is able to convert power very efficiently by using its built in maximum power point tracking circuitry. It is also capable of circumventing the cold start voltage requirements with the aid of external energy storage, the battery in this case. Most external components were chosen based on the Applications Information section of the datasheet while the programming resistors were chosen for the specific battery type and output voltage. The main challenge was the steering of the power path to make sure that the two charging and power supply circuits(EHU and CU)  do not conflict. To avoid conflict the charging paths and the power paths needed to be separated. For this the ADG884BRMZ[[4]](#ADG884BRMZ) analogue switch was chosen for having the lowest ON state resistance out of devices available from suppliers. The advantage of using an analogue switch is the high speed at which they can switch the two power paths while still having a short disconnect time making sure that power only flows one way. The schematic of this circuit is shown on the figure below:
+
+
 ## Battery Gauge
+
+The circuit of the battery gauge was adapted from the datasheet of the battery gauge IC, the MAX17048G[[5]](#MAX17048G) from Maxim Integrated. This component was chosen as it only requires one external component(apart from pull-up resistors) reducing the total occupied area as well as it consumes very little power while measuring the battery status with very high precision. During layout the considerations outlined in the datasheet were taken into account. The final schematic is shown on the figure below:
 
 
 # Sensor Board
 
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
+<a name="ADP5092">3</a>: [ADP5092](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP5091-5092.pdf)
+<a name="ADP5092">4</a>: [ADG884BRMZ](https://www.analog.com/media/en/technical-documentation/data-sheets/ADG884.pdf)
+<a name="MAX17048G">5</a>: [MAX17048G](https://datasheets.maximintegrated.com/en/ds/MAX17048-MAX17049.pdf)
