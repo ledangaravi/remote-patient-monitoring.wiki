@@ -13,15 +13,15 @@ At this point, the features of both designs stated above were combined to create
 Having made an app that performs the necessary functions and has a competent GUI, the next step was to finalize the app by adding extra features and functions. These included pages such as “Settings”, “Alert History”, “Quiet Mode”, “About” and a menu for navigating between the pages. All the pages mentioned required new classes and had to be configured to have the same theme and design. Finally, the colour scheme was decided to be based on Imperial College London’s colours, a designated Bluetooth button was implemented as well as SOS text messages and contact emails.
 
 
-**Technical Implementation**
+## Technical Implementation
 
 This section goes through and explains how the code for the iOS app works, as well as provides the resources used to accomplish it. In order to simplify this process, the app implementation has been divided into three main sections: Bluetooth backend, graphical user interface (GUI) and interaction of pages.
 
-### ## Bluetooth Backend 
+# Bluetooth Backend 
 
 As stated in the design history, 
 
-Graphical User Interface
+# Graphical User Interface
 
 
-Interaction of Pages
+# Interaction of Pages
