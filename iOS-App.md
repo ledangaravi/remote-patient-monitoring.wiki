@@ -15,11 +15,11 @@ Having made an app that performs the necessary functions and has a competent GUI
 
 # Technical Implementation
 
-This section goes through and explains how the code for the iOS app works, as well as provides the resources used to accomplish it. In order to simplify this process, the app implementation has been divided into three main sections: Bluetooth backend, graphical user interface (GUI) and interaction of pages. The development platform used to create the app is Apple’s XCode and the programming language is Swift.
+This section goes through and explains how the code for the iOS app works, as well as provides the resources used to accomplish it. In order to simplify this process, the app implementation has been divided into three main sections: Bluetooth backend, graphical user interface (GUI) and interaction of pages. The development platform used to create the app is Apple’s XCode and the programming language is Swift. Hence the main refrence for the code is the [Apple Developer Documentation Website](https://developer.apple.com/documentation/) 
 
 ### Pages, Features and their Interaction
 
-The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s UIViewconroller [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features.
+The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features.
 
 
 ###   Bluetooth Backend 
