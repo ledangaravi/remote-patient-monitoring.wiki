@@ -24,5 +24,3 @@ means 1200 TEU per ship.
 ## Part 3: Supply Chain Integrity
 Mouser Electronics is the [First Authorized Distributor to Receive AS6496 Accreditation for Strong Anti-Counterfeit Measures](https://passive-components.eu/mouser-electronics-first-authorized-distributor-to-receive-as6496-accreditation-for-strong-anti-counterfeit-measures/)
 
-[First Authorized Distributor to Receive AS6496 Accreditation for Strong Anti-Counterfeit Measures](https://google.com)
-
