@@ -23,6 +23,9 @@ The circuit of the battery gauge was adapted from the datasheet of the battery g
 
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
+
 <a name="ADP5092">3</a>: [ADP5092](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP5091-5092.pdf)
+
 <a name="ADP5092">4</a>: [ADG884BRMZ](https://www.analog.com/media/en/technical-documentation/data-sheets/ADG884.pdf)
+
 <a name="MAX17048G">5</a>: [MAX17048G](https://datasheets.maximintegrated.com/en/ds/MAX17048-MAX17049.pdf)
