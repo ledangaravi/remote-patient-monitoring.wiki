@@ -27,6 +27,7 @@ Due to the way XCode works, each page is usually its own custom class that is a 
 
 `override func collectionView(_ collectionView: UICollectionView,
                                cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+
     let cell = self.collectionView?.dequeueReusableCell(withReuseIdentifier: "ProductCell",
                                                         for: indexPath) as! ProductCell
 
