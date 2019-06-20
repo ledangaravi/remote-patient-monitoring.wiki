@@ -25,31 +25,31 @@ As mentioned in the design history section, the GUI of this app is based on Goog
 
 Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features. The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). The custom class for this page is HomeViewController. It contains the method viewdidload() which is responsible for loading the page with all its features upon instantiation. This includes all design specifications such as theme, background colour etc as well as loading all the cards that contain the measurements. As an example, the following is an snippet of a function that is called during viewdidload() where the cards are all loaded:
 
-`override func collectionView(_ collectionView: UICollectionView,
-                               cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
+``override func collectionView(_ collectionView: UICollectionView,`
+                               `cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {`
 
-    let cell = self.collectionView?.dequeueReusableCell(withReuseIdentifier: "ProductCell",
-                                                        for: indexPath) as! ProductCell
+    `let cell = self.collectionView?.dequeueReusableCell(withReuseIdentifier: "ProductCell",`
+                                                        `for: indexPath) as! ProductCell`
 
-    // Set the properties of the cell
-    let product = Catalog.productAtIndex(index: indexPath.row)
+    `// Set the properties of the cell`
+    `let product = Catalog.productAtIndex(index: indexPath.row)`
 
-    cell.imageView.image = UIImage(named: product.imageName)!.withRenderingMode(.alwaysTemplate)
+    `cell.imageView.image = UIImage(named: product.imageName)!.withRenderingMode(.alwaysTemplate)`
 
-    cell.imageView.tintColor = GMColor.imperialblue()
+    `cell.imageView.tintColor = GMColor.imperialblue()`
 
-    cell.nameLabel.text = product.productName
+    `cell.nameLabel.text = product.productName`
 
-    cell.priceLabel.text = product.price
+    `cell.priceLabel.text = product.price`
 
-    cell.indexPath = indexPath
+    `cell.indexPath = indexPath`
 
-    cell.delegate = self
+    `cell.delegate = self`
 
-    cell.updateChart()
+    `cell.updateChart()`
 
-    return cell
-  }`
+    `return cell`
+  `}``
 
 
 ###   Bluetooth Backend 
