@@ -14,5 +14,4 @@ Having made an app that performs the necessary functions and has a competent GUI
 
 
 **Technical Implementation**
-
-[test ](facebook.com)
+[test](google.com)
