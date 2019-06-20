@@ -17,6 +17,10 @@ Having made an app that performs the necessary functions and has a competent GUI
 
 This section goes through and explains how the code for the iOS app works, as well as provides the resources used to accomplish it. In order to simplify this process, the app implementation has been divided into three main sections: Bluetooth backend, graphical user interface (GUI) and interaction of pages. The development platform used to create the app is Apple’s XCode and the programming language is Swift. Hence the main refrence for the code is the [Apple Developer Documentation Website](https://developer.apple.com/documentation/).
 
+###   Graphical User Interface
+
+As mentioned in the design history section, the GUI of this app is based on Google’s [Material Design]( https://material.io/design/). This platform provides many useful components which can be fount on their [GitHub page]( https://github.com/material-components/material-components-ios). There are two main components used in the app. The first is [Cards](https://github.com/material-components/material-components-ios/tree/develop/components/Cards) which were used to display the measurements coming from the device, the reason they were used is their attractive design and their ability to expand to show more information. The specific object used throughout the code is _MDCCardCollectionCell()_ which allow multiple instances (a collection) of the card object which can easily be configured to look and function the same. The second main component used is [AppBar]( https://github.com/material-components/material-components-ios/tree/develop/components/AppBar) which displays information and actions relating to a given page such as the title and the menu button. The object used in the code to instatiate the Appbars in _MDCAppBarViewController()_.
+
 ### Pages, Features and their Interaction
 
 The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features.
@@ -26,7 +30,5 @@ The app contains a main page (main dashboard), that serves multiple purposes inc
 
 As stated in the design history, 
 
-###   Graphical User Interface
 
-As mentioned in the design history section, the GUI of this app is based on Google’s [Material Design]( https://material.io/design/). This platform provides many useful components which can be fount on their [GitHub page]( https://github.com/material-components/material-components-ios). There are two main components used in the app. The first is Cards which were used to display the measurements coming from the device, the reason they were used is their attractive design and their ability to expand to show more information. The specific object used throughout the code is _MDCCardCollectionCell()_ which allow multiple instances (a collection) of the card object which can easily be configured to look and function the same. The second main component used is [AppBar]( https://github.com/material-components/material-components-ios/tree/develop/components/AppBar) which displays information and actions relating to a given page such as the title and the menu button. The object used in the code to instatiate the Appbars in _MDCAppBarViewController()_.
 
