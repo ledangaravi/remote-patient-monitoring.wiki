@@ -1,6 +1,6 @@
 # Overview
 
-This page provides the documentation for the iOS app of Patient24, it includes the full design history and evolution of the app as well as a detailed explanation of the technical implementation. 
+This page provides the documentation for the iOS app of Patient24, it includes the full design history and evolution of the app as well as a detailed explanation of the technical implementation. All relavant resources can be accessed through the blue links.
 
 # Design History
 
