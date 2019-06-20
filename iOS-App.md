@@ -80,3 +80,5 @@ As stated in the design history,
 
 ### Going Further
 
+If the need arises, more features and pages can be added to this app fairly simply by following the same style of the existing pages. If a new page is needed, a new custom class must be created for it, and by adding a similar _viewdidload ()_ method to the rest of the pages, it will have the same theme and design. It would be possible to manually adjust the page by creating a new Storyboard controller for it and linking it to its newly created class. As fair as Bluetooth is concerned, since the backend for it is ready, it is straightforward to add new services/characteristics by following the same pattern as the rest.
+
