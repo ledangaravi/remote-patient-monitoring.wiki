@@ -23,7 +23,7 @@ As mentioned in the design history section, the GUI of this app is based on Goog
 
 ### Pages, Features and their Interaction
 
-Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features. The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). The custom class for this page is HomeViewController.swift. It contains the method viewdidload() which is responsible for loading the page with all its features upon instantiation. This includes all design specifications such as theme, background colour etc as well as loading all the cards that contain the measurements. As an example, the following is an snippet of a function that is called during viewdidload() where the cards are all loaded:
+Due to the way XCode works, each page is usually its own custom class that is a variant of (inherits from) Apple’s [UIViewController](https://developer.apple.com/documentation/uikit/uiviewcontroller) class that allows a great deal of flexibility when it comes to designing pages and features. The app contains a main page (main dashboard), that serves multiple purposes including displaying the measurements coming from the device, having the Bluetooth backend as well as instantiating the other pages (by calling the menu page). The custom class for this page is _HomeViewController.swift_. It contains the method _viewdidload()_ which is responsible for loading the page with all its features upon instantiation. This includes all design specifications such as theme, background colour etc as well as loading all the cards that contain the measurements. As an example, the following is an snippet of a function that is called during _viewdidload()_ where the cards are all loaded:
 
 ```swift
 override func collectionView(_ collectionView: UICollectionView,
@@ -50,16 +50,16 @@ let cell = self.collectionView?.dequeueReusableCell(withReuseIdentifier: "Produc
 
     return cell }
 ````
-Where product refers to an array that contains all the measurements (services) that will have their own card.
+Where _product_ refers to an array that contains all the measurements (services) that will have their own card.
 
-Moreover, this class is linked to the other classes (pages) by having a menu button with a function that creates and presents an object of the menu class called MenuViewController.swift. This happens as shown below:
+Moreover, this class is linked to the other classes (pages) by having a menu button with a function that creates and presents an object of the menu class called _MenuViewController.swift_. This happens as shown below:
 ````swift 
    @objc func menuItemTapped(sender: Any) {
     let menu:MenuViewController = UIStoryboard(name: "Main", bundle: nil).instantiateViewController(withIdentifier: "menu") as! MenuViewController
     self.present(menu, animated: false, completion: nil)
 }
 ````
-Hence if the button is tapped, a MenuViewController appears on screen. The purpose of this class is to be a method of navigating between all the pages. It contains a similar viewdidload() to the HomeViewController where all the design features are initiated. The rest of the code for this class is effectively buttons that present the rest of the pages, each one with a customised transition animation. As an example, the following is the presentation (instantiation) of the “Quiet mode” page that transitions from right to left:
+Hence if the button is tapped, a _MenuViewController_ appears on screen. The purpose of this class is to be a method of navigating between all the pages. It contains a similar _viewdidload()_ to the _HomeViewController_ where all the design features are initiated. The rest of the code for this class is effectively buttons that present the rest of the pages, each one with a customised transition animation. As an example, the following is the presentation (instantiation) of the “Quiet mode” page that transitions from right to left:
 ````swift 
 @IBAction func quietb(_ sender: Any) {
         let quiet: quietMode  = UIStoryboard(name: "Main", bundle: nil).instantiateViewController(withIdentifier: "quiet") as! quietMode
