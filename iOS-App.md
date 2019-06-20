@@ -29,15 +29,24 @@ Due to the way XCode works, each page is usually its own custom class that is a 
                                cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
     let cell = self.collectionView?.dequeueReusableCell(withReuseIdentifier: "ProductCell",
                                                         for: indexPath) as! ProductCell
+
     // Set the properties of the cell
     let product = Catalog.productAtIndex(index: indexPath.row)
+
     cell.imageView.image = UIImage(named: product.imageName)!.withRenderingMode(.alwaysTemplate)
+
     cell.imageView.tintColor = GMColor.imperialblue()
+
     cell.nameLabel.text = product.productName
+
     cell.priceLabel.text = product.price
+
     cell.indexPath = indexPath
+
     cell.delegate = self
+
     cell.updateChart()
+
     return cell
   }`
 
