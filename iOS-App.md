@@ -17,11 +17,11 @@ Having made an app that performs the necessary functions and has a competent GUI
 
 This section goes through and explains how the code for the iOS app works, as well as provides the resources used to accomplish it. In order to simplify this process, the app implementation has been divided into three main sections: Bluetooth backend, graphical user interface (GUI) and interaction of pages.
 
-##  Bluetooth Backend 
+###   Bluetooth Backend 
 
 As stated in the design history, 
 
-##  Graphical User Interface
+###   Graphical User Interface
 
 
-##  Interaction of Pages
+###   Interaction of Pages
