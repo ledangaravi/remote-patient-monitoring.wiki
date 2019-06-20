@@ -28,4 +28,5 @@ As stated in the design history,
 
 ###   Graphical User Interface
 
+As mentioned in the design history section, the GUI of this app is based on Google’s [Material Design]( https://material.io/design/). This platform provides many useful components which can be fount on their [GitHub page]( https://github.com/material-components/material-components-ios). There are two main components used in the app. The first is Cards which were used to display the measurements coming from the device, the reason they were used is their attractive design and their ability to expand to show more information. The specific object used throughout the code is _MDCCardCollectionCell()_ which allow multiple instances (a collection) of the card object which can easily be configured to look and function the same. The second main component used is [AppBar]( https://github.com/material-components/material-components-ios/tree/develop/components/AppBar) which displays information and actions relating to a given page such as the title and the menu button. The object used in the code to instatiate the Appbars in _MDCAppBarViewController()_.
 
