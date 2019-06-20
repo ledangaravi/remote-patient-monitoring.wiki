@@ -12,5 +12,7 @@ At this point, the features of both designs stated above were combined to create
 
 Having made an app that performs the necessary functions and has a competent GUI, the next step was to finalize the app by adding extra features and functions. These included pages such as “Settings”, “Alert History”, “Quiet Mode”, “About” and a menu for navigating between the pages. All the pages mentioned required new classes and had to be configured to have the same theme and design. Finally, the colour scheme was decided to be based on Imperial College London’s colours, a designated Bluetooth button was implemented as well as SOS text messages and contact emails.
 
+find it at https://www.google.com/search?client=safari&rls=en&ei=bJMLXab_PJPE8gKIq4zoAQ&q=adding+refrences+in+github+wiki&oq=adding+refrences+in+github+wiki&gs_l=psy-ab.12...0.0..1469...0.0..2.0.0.......4......gws-wiz.LvZ_3-dR86s
+
 
 **Technical Implementation**
