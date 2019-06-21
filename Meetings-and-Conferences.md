@@ -1,2 +1,2 @@
-record of meetings / minutes 
+record of meetings / minutes ,
 discussion of conferences visited
