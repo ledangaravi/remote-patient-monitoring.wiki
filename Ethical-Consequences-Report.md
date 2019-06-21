@@ -12,7 +12,14 @@ Additionally, extra attention should be paid when involved with special categori
 Crucially, whenever and however personal data is collected, Patient24 must have the both the ethical and legal obligations to ensure the participants’ information is properly protected. This is essential to safeguarding their rights and freedoms. 
 
 
-## Issues with Telemedicine
+## Telemedical Ethical Issues
+
+This section explores the ethical prospects of patient24 as a telemedical device and is based on the [Application of Ethics for Providing Telemedicine Services and Information Technology]( https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5723167/?fbclid=IwAR1iGDlOkTmSXvwDHoUWXyfc8raD2TpVWDnATJTw8c4XzegtevMZUpYlhQA). According to the World Health Organisation (WHO), telemedicine is defined as the provision of online healthcare services when the distance between a service provider and a patient matters. Hence when considering the ethical consequences of telemedicine, it implies a “consideration of patient’s benefit or loss in receiving telemedicine services and his/her right to choose the therapy and react to dissatisfactory services.”
+
+The ethical issues that are unique to telemedicine relate to multiple areas. The first one is arguably the most obvious and is related to the previous section: security and confidentiality. Clinical specialists must make sure of the confidentiality of a patient’s electronic date while receiving, storing and transferring data. Therefore should Patient24 become a certified telemedical device, it must have a very robust security system as well as obtain a patient’s informed consent in advance. 
+
+The other issue is to do with the impact on the healing relationship. For example, the loss of touch and the reliance on digital diagnoses. This means that the technology in question requires a very high quality with a small margin for error. In addition, telemedicine affects the conventional doctor-patient relationship as the use of a telemedical device may cut down on the relationship which could potentially reduce the trust between patient and doctor. Another factor to consider is the burden that this form of new technology may impose on sick and dying patients. 
+
 
 
 ## Other Ethical Consequences
