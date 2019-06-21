@@ -2,13 +2,7 @@ The source code for the Android app can be found using this [link](https://githu
 
 Android applications are made up of four primary components: 
 1. Fragments & Activities
-* MainActivity.java
-* LiveDashboardFragment.java
-* patientViewFragment.java
-* SettingsFragment.java
-* AboutFragment.java
 2. Services
-
 3. Broadcast Receivers
 4. Content Providers
  
