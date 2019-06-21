@@ -1,9 +1,9 @@
 # Report Of Ethical Consequences 
 
-### Overview 
+## Overview 
 
 
-### Data Protection
+## Data Protection
 
 Data protection has become a central ethical issue in Europe as well as a fundamental human right. This is with regard to human dignity and the principle that everyone should be valued and respected, specifically when it comes to their data and what is done with it. This issue arises due to the fact that patient24 actively takes measurements of patients. In addition, there exists a designated server where the data is sent and can be analysed. Having stated that, according to the European Commission’s [Ethics and data protection document]( http://ec.europa.eu/research/participants/data/ref/h2020/grants_manual/hi/ethics/h2020_hi_ethics-data-protection_en.pdf) ,  if a proposal involves the processing of any personal data, the collaborators must be apple to demonstrate compliance with both legal and ethical requirements. 
 
@@ -12,8 +12,8 @@ Additionally, extra attention should be paid when involved with special categori
 Crucially, whenever and however personal data is collected, Patient24 must have the both the ethical and legal obligations to ensure the participants’ information is properly protected. This is essential to safeguarding their rights and freedoms. 
 
 
-### Issues with Telemedicine
+## Issues with Telemedicine
 
 
-### Other Ethical Consequences
+## Other Ethical Consequences
 
