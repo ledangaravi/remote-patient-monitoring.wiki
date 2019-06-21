@@ -18,7 +18,10 @@ This section explores the ethical prospects of patient24 as a telemedical device
 
 The ethical issues that are unique to telemedicine relate to multiple areas. The first one is arguably the most obvious and is related to the previous section: security and confidentiality. Clinical specialists must make sure of the confidentiality of a patient’s electronic date while receiving, storing and transferring data. Therefore should Patient24 become a certified telemedical device, it must have a very robust security system as well as obtain a patient’s informed consent in advance. 
 
-The other issue is to do with the impact on the healing relationship. For example, the loss of touch and the reliance on digital diagnoses. This means that the technology in question requires a very high quality with a small margin for error. In addition, telemedicine affects the conventional doctor-patient relationship as the use of a telemedical device may cut down on the relationship which could potentially reduce the trust between patient and doctor. Another factor to consider is the burden that this form of new technology may impose on sick and dying patients. 
+The other issue is to do with the impact on the healing relationship. For example, the loss of touch and the reliance on digital diagnoses. This means that the technology in question requires a very high quality with a small margin for error. As a specific example: patient24 has an alert system that uses thresholds based on machine learning algorithms to give out alerts and warnings. These threshold must be calculated with extremely high accuracy for them to be accepted by professional physicians. 
+
+ In addition, telemedicine affects the conventional doctor-patient relationship as the use of a telemedical device may cut down on the relationship which could potentially reduce the trust between patient and doctor. Another factor to consider is the burden that this form of new technology may impose on sick and dying patients. 
+
 
 
 
