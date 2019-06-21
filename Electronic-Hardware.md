@@ -23,6 +23,23 @@ The circuit of the battery gauge was adapted from the datasheet of the battery g
 
 # Sensor Board
 
+The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG sensor, and IMU.  
+
+## SoC
+
+
+
+## Green Light PPG Sensor
+
+
+
+## IR PPG Sensor
+
+
+
+## IMU
+
+
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
 
