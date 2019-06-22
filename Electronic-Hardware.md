@@ -38,7 +38,7 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 
 
 ## IMU
-
+The Inertial Measurement Unit (IMU) that was decided to be deployed was the LSM6DSL [[7]] by STMicroelectronics. There were several reasons this specific IMU was chosen to particular advantage. Foremost, its low-power consumption of 0.4mA is noteworthy - less than half of its closest competitor, the LSM6DS33 [[8]] - also by STMicroelectronics. This meant the power budget at hand was not compromised beyond necessary. Its built-in pedometer algorithm meant a well-established methodology could be used without hassle - the threshold for a genuine _step_ was established through testing. In parallel, the IMU accelerator _x-, y-, z-_ values capability could be fed into the other sensor values' signal processing algorithms to reduce motion artefacts and tremors. Despite a lower FIFO storage space (4KB) compared to the LSM6DS33 (8KB), this was not a drawback for us thanks to its _Continuous Mode_ [5.4.3, [[7]]], which meant delayed pre-processed values were consistently being fed into the micro-controller.
 
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
@@ -52,3 +52,7 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 <a name="ADP5092">5</a>: [ADG884BRMZ](https://www.analog.com/media/en/technical-documentation/data-sheets/ADG884.pdf)
 
 <a name="MAX17048G">6</a>: [MAX17048G](https://datasheets.maximintegrated.com/en/ds/MAX17048-MAX17049.pdf)
+
+<a name="LSM6DSL">7</a>: [LSM6DSL](https://www.st.com/resource/en/datasheet/lsm6dsl.pdf)
+
+<a name="LSM6DS33">8</a>: [LSM6DS33](https://www.st.com/resource/en/datasheet/lsm6ds33.pdf)
