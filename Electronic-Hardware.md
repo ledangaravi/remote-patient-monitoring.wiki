@@ -23,7 +23,7 @@ The circuit of the battery gauge was adapted from the datasheet of the battery g
 
 # Sensor Board
 
-The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG sensor, and IMU.  
+The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG sensor, and IMU (including temperature).  
 
 ## SoC
 
@@ -38,7 +38,9 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 
 
 ## IMU
-The Inertial Measurement Unit (IMU) that was decided to be deployed was the LSM6DSL[[7]](#LSM6DSL) by STMicroelectronics. There were several reasons this specific IMU was chosen to particular advantage. Foremost, its low-power consumption of 0.4mA is noteworthy - less than half of its closest competitor, the LSM6DS33[[8]](#LSM6DSL)- also by STMicroelectronics. This meant the power budget at hand was not compromised beyond necessary. Its built-in pedometer algorithm meant a well-established methodology could be used without hassle - the threshold for a genuine _step_ was established through testing. In parallel, the IMU accelerator _x-, y-, z-_ values capability could be fed into the other sensor values' signal processing algorithms to reduce motion artefacts and tremors. Despite a lower FIFO storage space (4KB) compared to the LSM6DS33 (8KB), this was not a drawback for us thanks to its _Continuous Mode_ [5.4.3, [[7]](#LSM6DSL)], which meant delayed pre-processed values were consistently being fed into the micro-controller.
+The Inertial Measurement Unit (IMU) that was decided to be deployed was the LSM6DSL[[7]](#LSM6DSL) by STMicroelectronics. There were several reasons this specific IMU was chosen to particular advantage. Foremost, its low-power consumption of 0.4mA is noteworthy - less than half of its closest competitor, the LSM6DS33[[8]](#LSM6DSL)- also by STMicroelectronics. This meant the power budget at hand was not compromised beyond necessary. Its built-in pedometer algorithm meant a well-established methodology could be used without hassle - the threshold for a genuine _step_ was established through testing. In parallel, the IMU accelerator _x-, y-, z-_ values capability could be fed into the other sensor values' signal processing algorithms to reduce motion artefacts and tremors. Despite a lower FIFO storage space (4KB) compared to the LSM6DS33 (8KB), this was not a drawback for us thanks to its _Continuous Mode_ [5.4.3, [[7]](#LSM6DSL)], which meant delayed pre-processed values were consistently being fed into the micro-controller. 
+The IMU also contained a built-in temperature sensor for an additional vital sign measurement. However, on further iterations it would be preferred to use a specifically-designed temperature sensor for skin (consider MAX30205 by Maxim Integrated) - the IMU suffered inaccuracies due to the surroundings (e.g. clothing) and the chip temperature itself. 
+The communications with the IMU were achieved using a standard I2C protocol. 
 
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
