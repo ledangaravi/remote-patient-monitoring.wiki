@@ -34,7 +34,7 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 
 
 ## IR PPG Sensor
-
+Peter please write for the max141 and i will supplement where necessary
 
 
 ## IMU
