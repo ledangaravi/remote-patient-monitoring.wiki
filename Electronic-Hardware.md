@@ -42,8 +42,8 @@ The Inertial Measurement Unit (IMU) that was decided to be deployed was the LSM6
 The IMU also contained a built-in temperature sensor for an additional vital sign measurement. However, on further iterations it would be preferred to use a specifically-designed temperature sensor for skin (consider MAX30205 by Maxim Integrated) - the IMU suffered inaccuracies due to the surroundings (e.g. clothing) and the chip temperature itself. 
 The communications with the IMU were achieved using a standard I2C protocol. 
 
-#Bill of Materials
-(https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Bill%20of%20Materials.xlsx)
+# Bill of Materials
+Download [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Bill%20of%20Materials.xlsx) the list of components required and the scalability available when buying in large quantities. Under economies of scale conditions, there is a reduction of total cost by 49.4%.
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
 
