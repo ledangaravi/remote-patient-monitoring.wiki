@@ -1,6 +1,6 @@
 # Minutes
 Find here minutes from some of the many team meetings that took place throughout the project. The team met up 1-2 times per week. We followed an Agile methodology with one week sprints (organised via [Trello](www.trello.com) software). We would discuss how tasks were going, what needed to be done, and how responsibilities were being delegated. For the most part of the project, the team was split into: 2x App development, 3x Hardware and Sensors, 1x Product Design. 
 
-[Team Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes_29.04.pdf)
-[Team Meeting 2](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes_06.05.pdf)
-[Client Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes_08.05.pdf)
+[Team Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2029.04.pdf)
+[Team Meeting 2](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2006.05.pdf)
+[Client Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2008.05.pdf)
