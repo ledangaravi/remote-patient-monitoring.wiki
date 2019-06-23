@@ -4,3 +4,13 @@ Find here minutes from a sample of the many team meetings that took place throug
 ### [Team Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2029.04.pdf)
 ### [Team Meeting 2](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2006.05.pdf)
 ### [Client Meeting 1](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Minutes/minutes%2008.05.pdf)
+
+# Conferences
+## Early Adopters Neighbourhood Learning Lab & Workshop
+### Wednesday 15th May 2019, 09:30-12:30
+### Hamilton Centre, Brunel University
+
+## TIHM Showcase Event
+### Friday 31st May 2019, 10:30 - 14:00
+### University of Surrey
+
