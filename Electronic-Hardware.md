@@ -43,7 +43,7 @@ The IMU also contained a built-in temperature sensor for an additional vital sig
 The communications with the IMU were achieved using a standard I2C protocol. 
 
 #Bill of Materials
-
+(https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Bill%20of%20Materials.xlsx)
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
 
