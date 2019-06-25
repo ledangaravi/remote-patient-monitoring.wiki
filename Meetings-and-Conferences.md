@@ -25,7 +25,7 @@ The team attended this conference as part of the Ruislip & Ickenham deployment o
 ### University of Surrey
 
 Purpose of visit was to:
-* Present the achievements and results of the first phase of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29).
+* Present the achievements and results of the first phase of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29#phase-1).
 * Visit the living lab to see the TIHM technology.
 * Meet people with dementia and carers who have been testing the technology.
 * To explain the commercialisation of TIHM.
