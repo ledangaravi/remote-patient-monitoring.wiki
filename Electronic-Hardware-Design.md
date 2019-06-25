@@ -47,16 +47,16 @@ Download [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/ma
 
 <a name="hdi_cost">1</a>: Based on quotes from [PCBWay](https://www.pcbway.com/)
 
-<a name="LTC4079">2</a>: [LTC4079](https://www.analog.com/media/en/technical-documentation/data-sheets/4079f.pdf)
+<a name="LTC4079">2</a>: [LTC4079 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/4079f.pdf)
 
-<a name="LD39015M33R">3</a>: [LD39015M33R](https://www.st.com/resource/en/datasheet/ld39015.pdf)
+<a name="LD39015M33R">3</a>: [LD39015M33R Datasheet](https://www.st.com/resource/en/datasheet/ld39015.pdf)
 
-<a name="ADP5092">4</a>: [ADP5092](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP5091-5092.pdf)
+<a name="ADP5092">4</a>: [ADP5092 Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ADP5091-5092.pdf)
 
-<a name="ADP5092">5</a>: [ADG884BRMZ](https://www.analog.com/media/en/technical-documentation/data-sheets/ADG884.pdf)
+<a name="ADP5092">5</a>: [ADG884BRMZ Datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ADG884.pdf)
 
-<a name="MAX17048G">6</a>: [MAX17048G](https://datasheets.maximintegrated.com/en/ds/MAX17048-MAX17049.pdf)
+<a name="MAX17048G">6</a>: [MAX17048G Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX17048-MAX17049.pdf)
 
-<a name="LSM6DSL">7</a>: [LSM6DSL](https://www.st.com/resource/en/datasheet/lsm6dsl.pdf)
+<a name="LSM6DSL">7</a>: [LSM6DSL Datasheet](https://www.st.com/resource/en/datasheet/lsm6dsl.pdf)
 
-<a name="LSM6DS33">8</a>: [LSM6DS33](https://www.st.com/resource/en/datasheet/lsm6ds33.pdf)
+<a name="LSM6DS33">8</a>: [LSM6DS33 Datasheet](https://www.st.com/resource/en/datasheet/lsm6ds33.pdf)
