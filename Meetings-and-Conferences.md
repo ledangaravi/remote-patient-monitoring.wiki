@@ -20,7 +20,7 @@ The team attended this conference as part of the Ruislip & Ickenham deployment o
 
 ![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Team%40Brunel.png)
 
-## [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf) Showcase Event
+## [TIHM Showcase Event](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf) 
 ### Friday 31st May 2019, 10:30 - 14:00
 ### University of Surrey
 
