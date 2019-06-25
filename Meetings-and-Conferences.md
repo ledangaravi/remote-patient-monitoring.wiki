@@ -16,11 +16,11 @@ This is your opportunity to learn and share your experience and views on the 3 E
 
 Discussions will include exploring how we can create sustainable and collaborative patient centred working alongside sharing and developing principles and functions within neighbourhood working.'
 
-The team attended this conference as part of the Ruislip & Ickenham deployment of Phase 2 of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29), in support of the client. It was valuable to the team by discussing the concept of Patient24 with local GPs who would be deploying the TIHM programme within their practices. The response was on the whole positive towards reducing the over-requirement for GP visits and introducing remote patient monitoring methods.
+The team attended this conference as part of the Ruislip & Ickenham deployment of Phase 2 of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29#phase-2), in support of the client. It was valuable to the team by discussing the concept of Patient24 with local GPs who would be deploying the TIHM programme within their practices. The response was on the whole positive towards reducing the over-requirement for GP visits and introducing remote patient monitoring methods.
 
 ![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Team%40Brunel.png)
 
-## TIHM Showcase Event
+## [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29) Showcase Event
 ### Friday 31st May 2019, 10:30 - 14:00
 ### University of Surrey
 
@@ -35,3 +35,5 @@ There were a series of speakers (including Professor Helen Rostill: Director of 
 Additionally, the team met with dementia patients and carers who were part of Phase 1 of TIHM and it was beneficial to discuss how a wrist wearable device would fit into their lifestyles and daily routines. The carers found taking regular measurements cumbersome, and a device that could consistently measure vital signs was of great value. 
 
 Private discussions with the technical team at University of Surrey after the conference were promising, showing interest and content in allowing the team to test the Patient24 device in the living lab, in conjunction with the other biomarkers currently being deployed. This would be a first step in seeking clinical approval for the device.
+
+For the full programme of the event including speaker profiles, attendees, and presentation summaries, click [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf).
