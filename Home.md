@@ -61,11 +61,3 @@ Welcome to the Patient24 wiki.
 ## [[Sustainability Report]]
 
 ## [[Ethical Consequences Report]]
-
-
-
-
-## linking to place on the page TEST  
-[Headers](#headers)      
-<a name="headers"/>
-# Header1
