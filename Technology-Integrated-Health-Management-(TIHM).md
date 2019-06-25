@@ -3,10 +3,10 @@
 
 ### Aims:
 
-* to improve the lives of people with dementia
-* to support people with dementia to stay safe and well in their own homes
-* to reduce hospital and care home admissions
-* to relieve the stress on carers.
+* To improve the lives of people with dementia.
+* To support people with dementia to stay safe and well in their own homes.
+* To reduce hospital and care home admissions.
+* To relieve the stress on carers.
 
 The study uses a network of internet enabled devices installed in a person's home, in combination with artificial intelligence, to enable clinicians to remotely monitor their health round the clock. If the technology identifies a problem, an alert is triggered and followed up by a clinical monitoring team.' [[1]](#NHS)
 ### Phase 1
