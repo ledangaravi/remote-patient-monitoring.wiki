@@ -20,12 +20,12 @@ The team attended this conference as part of the Ruislip & Ickenham deployment o
 
 ![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Team%40Brunel.png)
 
-## [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29) Showcase Event
+## [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf) Showcase Event
 ### Friday 31st May 2019, 10:30 - 14:00
 ### University of Surrey
 
 Purpose of visit was to:
-* Present the achievements and results of the first phase of TIHM.
+* Present the achievements and results of the first phase of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29).
 * Visit the living lab to see the TIHM technology.
 * Meet people with dementia and carers who have been testing the technology.
 * To explain the commercialisation of TIHM.
