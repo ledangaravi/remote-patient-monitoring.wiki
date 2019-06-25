@@ -24,3 +24,14 @@ The team attended this conference as part of the Ruislip & Ickenham deployment o
 ### Friday 31st May 2019, 10:30 - 14:00
 ### University of Surrey
 
+Purpose of visit was to:
+* Present the achievements and results of the first phase of TIHM.
+* Visit the living lab to see the TIHM technology.
+* Meet people with dementia and carers who have been testing the technology.
+* To explain the commercialisation of TIHM.
+
+There were a series of speakers (including Professor Helen Rostill: Director of Innovation, Development and Therapies at Surrey and Borders Partnership NHS Foundation Trust) who identified: "the findings from the first phase of TIHM, the potential of this technology and our plans to scale this to other localities within and outside of the NHS. Professor Ramin Nilforooshan, Consultant Psychiatrist at Surrey and Borders Partnership and the clinical lead on TIHM, and Payam Barnaghi, Professor of Machine Intelligence at the University of Surrey and the technical lead for the study". 
+
+Additionally, the team met with dementia patients and carers who were part of Phase 1 of TIHM and it was beneficial to discuss how a wrist wearable device would fit into their lifestyles and daily routines. The carers found taking regular measurements cumbersome, and a device that could consistently measure vital signs was of great value. 
+
+Private discussions with the technical team at University of Surrey after the conference were promising, showing interest and content in allowing the team to test the Patient24 device in the living lab, in conjunction with the other biomarkers currently being deployed. This would be a first step in seeking clinical approval for the device.
