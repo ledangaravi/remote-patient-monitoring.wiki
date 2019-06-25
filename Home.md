@@ -1,6 +1,8 @@
 # Patient24
 Welcome to the Patient24 wiki.
 
+[Promotional Video](https://www.youtube.com/watch?v=plrVBWvTG4c) as shown at the Hackbooth, 13th June 2019.
+
 # ToDo List
 * Full design history from concept to implementation and build 
 * Record of meetings, requirements gathering and decisions taken 
@@ -12,28 +14,29 @@ Welcome to the Patient24 wiki.
 * Detailed and well organised enabling engineer to recall activities , and be of use as evidence in any potential legal dispute or exchange with 3rd party
 
 
-## Table of Contents
+# Table of Contents
 
-<details><summary>Hardware</summary>
 
-### [Strap Design](Strap)
+## Hardware
+### [[Strap Design]]
 
-### [Electronic Hardware Design](Electronic-Hardware)
-   * [Power Board](hardware#power-board)
-   * [Sensor Board](hardware#sensor-board)
+### [[Electronic Hardware Design]]
+   * [[Power Board | Electronic Hardware Design#Power Board]]
+   * [[Sensor Board | Electronic Hardware Design#Sensor Board]]
 
-### [Assembly and testing](assembly.and.testing)
-   * [Assembly](link.to.assembly)
-   * [Testing](link.to.testing)
+### [[Assembly and Testing]]
+   * [[PCB Assembly | Assembly and Testing#PCB Assembly]]
+   * [[Testing | Assembly and Testing#Testing]]
 
-</details>
 
-<details><summary>Embedded Software</summary>
 
-### Core Software
-   * [Power management](link.to.pwrmgt)
-   * [BLE](link.to.ble)
-   * [NFC](link.to.nfc)
+## Embedded Software
+
+### [[Power management]]
+
+### [[Connectivity]]
+   * [[Bluetooth Low Energy (BLE) | Connectivity#Bluetooth Low Energy (BLE)]]
+   * [[Near-Field Communication (NFC) | Connectivity#Near-Field Communication (NFC)]]
 
 ### Peripheral drivers
    * [BH1792GLC - Green light PPG](link.to.bh)
@@ -41,14 +44,20 @@ Welcome to the Patient24 wiki.
    * [LSM6DSL - IMU](link.to.imu)
    * [MAX17048 - Battery Gauge](link.to.gauge)
 
-</details>
+## [[Smartphone Applications]]
+  * [[App Design History]]
+  * [[Android App]]
+  * [[iOS App]]
 
-<details><summary>Smartphone Applications</summary>
+## [[Meetings and Conferences]]
 
-   * [iOS](www.google.com)
-   * [Android](www.google.com)
+## [[Technology Integrated Health Management (TIHM)]]
 
-</details>
+## [[Sustainability Report]]
+
+## [[Ethical Consequences Report]]
+
+
 
 
 ## linking to place on the page TEST  
