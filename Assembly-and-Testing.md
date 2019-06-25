@@ -15,4 +15,4 @@ The key points when laser cutting the stencils:
 
 The board is then pasted and populated with the components and finally placed in the reflow oven. Preheat to 160°C for 3 minutes, increase to 247°C for 2 minutes and finally a slow 3 minute cool-down to 210°C. For the two sided sensor board, the side facing the skin is soldered first, with the exception of the large LEDs and photo diodes. These can not take the temperature and due to their size might fall of when the the board is flipped and the other side is being soldered in the oven. These components need to be hand soldered at the end.
 
-#Testing
+# Testing
