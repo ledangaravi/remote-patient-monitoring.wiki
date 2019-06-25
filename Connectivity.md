@@ -1,6 +1,4 @@
-# Bluetooth Low Energy (BLE)
-
-
+# Bluetooth Low Energy
 
 The device is set up in the BLE peripheral role, providing the data through notifications using various standard as well as custom services. The [S132 SoftDevice](https://www.nordicsemi.com/?sc_itemid=%7BE84A30EC-12FC-4CAE-9936-0A3DD2BBE61B%7D) Bluetooth 5 protocol stack is used for its high performance, broad feature set and wide support. The BLE code is based on the Nordic [Heart Rate Application](https://infocenter.nordicsemi.com/topic/com.nordic.infocenter.sdk5.v15.3.0/ble_sdk_app_hrs.html) which is further expanded by additional services.
 
