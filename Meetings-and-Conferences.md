@@ -19,6 +19,7 @@ Discussions will include exploring how we can create sustainable and collaborati
 The team attended this conference as part of the Ruislip & Ickenham deployment of Phase 2 of [TIHM](https://github.com/ledangaravi/remote-patient-monitoring/wiki/Technology-Integrated-Health-Management-%28TIHM%29#phase-2), in support of the client. It was valuable to the team by discussing the concept of Patient24 with local GPs who would be deploying the TIHM programme within their practices. The response was on the whole positive towards reducing the over-requirement for GP visits and introducing remote patient monitoring methods.
 
 ![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Team%40Brunel.png)
+
 The team with a statue of Isambard Kingdom Brunel at the Brunel University Campus.
 
 ## [TIHM Showcase Event](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf) 
