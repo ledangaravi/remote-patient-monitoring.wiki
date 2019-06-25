@@ -11,7 +11,7 @@
 The study uses a network of internet enabled devices installed in a person's home, in combination with artificial intelligence, to enable clinicians to remotely monitor their health round the clock. If the technology identifies a problem, an alert is triggered and followed up by a clinical monitoring team.' [[1]](#NHS)
 ### Phase 1
 
-The first phase of the programme was completed in 2017 with 400 people recruited for trial for 6 months. Half had access to the network of 21 IoT devices available, whilst the other half remained on the standard care programme. The University of Surrey carried out independent evaluations of the data amalgamated to show "significant and sustained reduction in neuropsychiatric symptoms, such as depression, agitation, anxiety and irritability." Additionally, carers also reported improved peace of mind and did not feel apprehensive sharing data with their GPs. "Nearly 80% of participants would immediately recommend TIHM." [[2]](#PPT)
+The first phase of the programme was completed in 2017 with 400 people recruited for trial for 6 months. Half had access to the network of 21 IoT devices available, whilst the other half remained on the standard care programme. The University of Surrey carried out independent evaluations of the data amalgamated to show 'significant and sustained reduction in neuropsychiatric symptoms, such as depression, agitation, anxiety and irritability.' Additionally, carers also reported improved peace of mind and did not feel apprehensive sharing data with their GPs. 'Nearly 80% of participants would immediately recommend TIHM.' [[2]](#PPT)
 
 ### Phase 2
  
