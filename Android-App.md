@@ -1,8 +1,8 @@
 The source code for the Android app can be found using this [link](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Smartphone%20Apps/Android/Patient24). The bluetooth low energy functionality of the app is based on the source code of the app [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox). This was done to reduce development time and ensure compatibility with the bluetooth chip used on the wearable which, like the app, is produced by NordicSemiconductor. 
 
 The implementation of the app can be broadly split into two parts:
-#### * [User Interface Components](ui-components)
-#### * [[Wireless Communication Components]]
+#### * [User Interface Components](#user-interface-components)
+#### * [Wireless Communication Components](#wireless-communication-components)
  
 ## User Interface Components
 ### Main Activity - _[MainActivity.java](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Smartphone%20Apps/Android/Patient24/app/src/main/java/com/frieling/android/Patient24App/newGUI/MainActivity.java)_
