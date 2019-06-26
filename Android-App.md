@@ -1,10 +1,8 @@
 The source code for the Android app can be found using this [link](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/Smartphone%20Apps/Android/Patient24). The bluetooth low energy functionality of the app is based on the source code of the app [nRF Toolbox](https://github.com/NordicSemiconductor/Android-nRF-Toolbox). This was done to reduce development time and ensure compatibility with the bluetooth chip used on the wearable which, like the app, is produced by NordicSemiconductor. 
 
-Android applications are made up of four primary components: 
-1. Fragments & Activities
-2. Services
-3. Broadcast Receivers
-4. Content Providers
+The implementation of the app can be broadly split into two parts:
+#### 1. [User Interface Components](ui-components)
+#### 2. [Wireless Communication Components](wireless-communication)
  
 ## UI Components
 ### Main Activity - _[MainActivity.java](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Smartphone%20Apps/Android/Patient24/app/src/main/java/com/frieling/android/Patient24App/newGUI/MainActivity.java)_
@@ -30,7 +28,7 @@ The [custom-analog-clock-view library](https://github.com/rosenpin/custom-analog
 The [android-about-page library](https://github.com/medyo/android-about-page) by github user medyo was used.
 
 
-## Communication
+## Wireless Communication
 ### Bluetooth Low Energy Service - _[BluetoothService.java](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Smartphone%20Apps/Android/Patient24/app/src/main/java/com/frieling/android/Patient24App/bluetooth/BluetoothService.java)_
 
 ### NFC
