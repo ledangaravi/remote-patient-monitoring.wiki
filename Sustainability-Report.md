@@ -9,14 +9,11 @@ Point 4 regarding environmental sustainability is most applicable to Patient24 a
 
 
 ## Part 1: Environmental Sustainability 
-[Mouser Electronics Recognized for Environmental Sustainability by the “Contribution to Sustainability” e-Legacy Award](https://www.mouser.co.uk/PublicRelationsMouserEnvironmentalCommitmentFinal/) (the industry’s highest award for sustainability).
+The nature of the design and assembly process of the Patient24 wearable means that the net sustainability impact of the device depends primarily on the sustainability of our suppliers. Our primary supplier of electronic components is Mouser, which is an industry leader in sustainability practices and was [recently recognized by the “Contribution to Sustainability” e-Legacy Award](https://www.mouser.co.uk/PublicRelationsMouserEnvironmentalCommitmentFinal/) (the industry’s highest award for sustainability). No information could be found on the suppliers of the wristband material, KUUQA DIRECT.
 
-Supplier of elastic is KUUQA DIRECT. A supplier in Shenzhen, China. 
 ### Carbon Footprint
-The PCB was ordered from china. While the
-[17,000 container ships](https://www.statista.com/statistics/264024/number-of-merchant-ships-worldwide-by-type/)
-[20.3 million TEU](https://www.statista.com/topics/1367/container-shipping/). The maximum mass of a TEU is [21,600kg](https://en.wikipedia.org/wiki/Twenty-foot_equivalent_unit) 
-means 1200 TEU per ship.
+The carbon footprint of our device is primarily constituted by the emissions caused by the manufacture and shipping of the materials. While little information is available regarding the CO2 emissions caused by the manufacture of materials, it is possible to make a judgement on the impact of shipping the PCB's, straps, and components. The PCB and strap are both shipped from China. Given the small physical size and mass of these components, the carbon footprint associated with them is small. Should production ever scale up, this will change and the impact of shipping will be re-examined. 
+
 ### Water Use
 No water is used in the assembly of the final device. No information is available concerning the water use of our suppliers. 
 
@@ -37,6 +34,4 @@ As in all healthcare technology contexts, the most important cyber security issu
 A further vulnerability to note is the Wi-Fi network in the patient's home, as access to this will potentially enable hackers to eavesdrop on the smartphones. Thus, the network should be upgraded to the latest security standards before deployment of the device.  
 
 ## Part 3: Supply Chain Integrity
-Mouser Electronics is the [First Authorized Distributor to Receive AS6496 Accreditation for Strong Anti-Counterfeit Measures](https://passive-components.eu/mouser-electronics-first-authorized-distributor-to-receive-as6496-accreditation-for-strong-anti-counterfeit-measures/)
-
-Amazon claims to have done due diligence on all of their suppliers to ensure their integrity, more details can be found in [Amazon's Modern Day Slavery statement](https://www.amazon.co.uk/gp/help/customer/display.html?ie=UTF8&nodeId=202151760&ref_=help_search_1). 
+Supply chain integrity refers to the visibility and traceability of products within the supply chain. Our primary elecronics supplier, Mouser Electronics, does well in this regard. It is the [first authorized distributor to receive AS6496 accreditation for strong anti-counterfeit measures](https://passive-components.eu/mouser-electronics-first-authorized-distributor-to-receive-as6496-accreditation-for-strong-anti-counterfeit-measures/). Furthermore, although little is known about the supplier of the strap, it was purchased on the online marketplace Amazon, which claims to have done due diligence on all of their suppliers to ensure their integrity, more details can be found in [Amazon's Modern Day Slavery statement](https://www.amazon.co.uk/gp/help/customer/display.html?ie=UTF8&nodeId=202151760&ref_=help_search_1). 
