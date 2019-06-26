@@ -1,3 +1,7 @@
+To maximise the market that the Patient24 solution addresses, it was decided to produce both and Android and an iOS app. The apps were developed in parallel to ensure consistency in functionality as well as the look and feel of the applications. The primary goal of the apps was to act as a base-station for the wearable while being extremely simple to use by the patient and/or carer. 
+
+The apps were implemented in four distinct sprints. 
+
 ### 1. Implementing Bluetooth Low Energy Functionality
 The starting point for this app was the implementation of Bluetooth Low Energy (BLE) as this was the most essential function of the app, connecting to the device and receiving data. Therefore, using various resources including Apple’s official documentations of BLE as well as a tutorial on creating BLE iOS application from scratch, the first prototype of the app was created. It was simple one-page app that displayed certain measurements such as heart rate when connected to a heart rate monitor. Despite it’s simple user interface, the backend for BLE was established and could be easily modified to add more services and connect to more devices.
 
