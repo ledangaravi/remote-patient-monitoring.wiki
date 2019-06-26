@@ -33,15 +33,15 @@
   * [[LSM6DSL - IMU | Peripheral Drivers#LSM6DSL - IMU]]
   * [[MAX17048 - Battery Gauge | Peripheral Drivers#MAX17048 - Battery Gauge]]
 
-## [[Smartphone Applications]]
+## [[Smartphone Apps]]
   * [[App Design History]]
   * [[Android App]]
   * [[iOS App]]
 
-## [[Meetings and Conferences]]
+# [[Meetings and Conferences]]
 
-## [[Technology Integrated Health Management (TIHM)]]
+# [[Technology Integrated Health Management (TIHM)]]
 
-## [[Sustainability Report]]
+# [[Sustainability Report]]
 
-## [[Ethical Consequences Report]]
+# [[Ethical Consequences Report]]
