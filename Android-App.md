@@ -3,17 +3,17 @@ The source code for the Android app can be found using this [link](https://githu
 The java classes used in the implementation of the app can be broadly split into two categories. The user interface components control the layout, appearance, and responses to user input. The communication classes handle the Bluetooth, NFC, and SMS functionality of the app. 
 
 * #### [User Interface Components](#user-interface-components)
-    * [Main Activity](main-activity)
+    * [Main Activity](#main-activity)
          * [Communication with Bluetooth Service](#communication-with-bluetooth-service)
          * [Communication with the Live Dashboard Fragment](#communication-with-the-live-dashboard-fragment)
          * [Communication with NFC Intents](#communication-with-nfc-intents)
-    * [Live Dashboard](live-dashboard)
+    * [Live Dashboard](#live-dashboard)
     * [Quiet Mode](#quiet-mode)
     * [Alert History](#alert-history)
     * [Settings](#settings) 
     * [About](#about) 
 * #### [Wireless Communication Components](#wireless-communication-components)
-    * [Bluetooth Low Energy Service](#bluetooth-low-energy-service---bluetoothservicejava)
+    * [Bluetooth Low Energy Service](#bluetooth-low-energy-service)
     * [NFC](#NFC)
     * [SMS](#SMS)
 
