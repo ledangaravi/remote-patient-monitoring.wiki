@@ -22,7 +22,7 @@ The dimensions of the parts are given in the table below:
 |Power PCB              |     20    |     30     |     2     |
 |Battery                |     20    |     26     |    3.8    |
 |Peltier                |     15    |     15     |    3.8    |
-|Heat Sink for Peliter  |     15    |	  15     |    2.5    |
+|Heat Sink for Peltier  |     15    |	  15     |    2.5    |
 
 # Design History
 
