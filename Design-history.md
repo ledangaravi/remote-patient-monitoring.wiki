@@ -129,6 +129,19 @@ This design was kept as the final design. It is very light, thin and particularl
 
 The drawings are available below:  
 The Power module:  
-<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="600" />  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="800" />  
 The Sensor module:  
-<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/SENSORMODULEP24.PNG" alt="sensor design2" width="450" /> 
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/SENSORMODULEP24.PNG" alt="sensor design2" width="800" /> 
+
+**Sewing the strap and final product**  
+The strap was sewed to the two modules. One side of the strap has a lining to integrate the NFC tag and the wires that goes from one module to the other. The other side is an adjustable velcro that allows to fit all the wrists. The fabric covers the entire sensor module.  
+The velcro was sewed to the fabric and then the fabric to the module. The video below shows the sewing of the velcro on the fabric.  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/sewing.gif" alt="First design" width="450" />  
+The final wristband without the PCB is in the figure below:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/readywristband.png" alt="First design" width="600" />  
+
+After adding the PCBs, Peltier module with heatsink, the battery and linked the two boards, the final design looked like that:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/whitestrap.png" alt="First design" width="400" />   
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/blackstrap.png" alt="First design" width="400" />  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/whiteandblackstrap.png" alt="First design" width="600" />  
+
