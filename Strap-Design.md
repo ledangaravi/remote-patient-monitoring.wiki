@@ -1,21 +1,20 @@
 # Basic Challenges of the Wearables Industry<br/>
-One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible.<br/>
-The wearable also needs to be non-invasive.<br/>
+One of the most challenging aspects of the wearable industry is the design. A wearable worn on the wrist needs to be small, narrow, adjustable and as light as possible. The wearable also needs to be non-invasive.<br/>
 -	Small: <br/>
-The wearable needs to be part of the body, like an add-on that doesn’t affect your everyday life. For this, a small device is necessary. If too big, the wearable may impede classic movement such as putting a shirt.<br/><br/>
+The wearable needs to be part of the body, like an add-on that doesn’t affect your everyday life. For this, a small device is necessary. If too big, the wearable may impede classic movement such as putting on a shirt.<br/><br/>
 -	Light: <br/>
-A very important aspect in a wearable is the weight. An excessive weight may affect everyday movement and may tire the wearer. In addition, the wearable location is the extremity of the arm (for a wristband), so the torque needed to move the mass is larger than anywhere else on the arm.<br/><br/>
+A very important aspect of a wearable is the weight. An excessive weight may affect everyday movement and may tire the wearer. In addition, the wearable location is at the extremity of the arm (for a wristband), so the torque needed to move the mass is larger than anywhere else on the arm.<br/><br/>
 -	Adjustable: <br/>
-Every wrist is different in terms of dimensions. Some wrists are extremely wide and some very narrow, in addition of that, the diameter of the wrist is very variable. The adjustable aspect of the wristband is therefore a key challenge. The adjustable aspect will be more detailed below.<br/><br/>
+Every wrist is different in terms of dimensions. Some wrists are extremely wide and some very narrow, in addition to that, the diameter of the wrist is very variable. The adjustable aspect of the wristband is therefore a key challenge, this is discussed in detail below.<br/><br/>
 
 # Design Considerations and Component Requirements  
 To begin, the wristband is mostly for elderly people, this group is known to have difficulties with complicated technologies so the object needs to be simple to put and simple to use.   
 The wearable is located on the wrist, it is a wristband.  
-The two main constraints of the design are the components that need to have direct contact with the skin: the Peltier module, the blood oxygen sensor and the green light PPG sensor. The other constraint is the location of the components. The two sensors (blood oxygen and PPG sensors) are located on the Sensor Board. They need to be located on the lower part of the wrist. The Peltier module is connected to the Power board and needs to have one side completely in contact with the skin to allow an important heat transfer.  
-The other important component that needs to be taken in account is the NFC tag, it needs enough space not to be strongly folded at any point. There is also wires that join the two boards.  
-The USB-C needs to be accessible to allow charging.  
+The two main constraints of the design are the components that need to have direct contact with the skin: the Peltier module, the blood oxygen sensor and the green light PPG sensor. The other constraint is the location of the components. The two sensors (blood oxygen and PPG sensors) are located on the sensor board. They need to be located on the lower part of the wrist. The Peltier module is connected to the power board and needs to have one side completely in contact with the skin to allow heat transfer.  
+The other important component that needs to be taken into account is the NFC tag, it needs enough space to not be strongly folded at any point. There are also wires that join the two boards.  
+The USB-C connector needs to be accessible to allow charging.  
   
-The dimensions of the parts are depicted in the table below:  
+The dimensions of the parts are given in the table below:  
 
 | Module name           | Width(mm) | Height(mm) | Depth(mm) |
 | --------------------- | --------- | ---------- | --------- |
@@ -28,10 +27,10 @@ The dimensions of the parts are depicted in the table below:
 # Design History
 
 ## Design 1<br/><br/>
-The first idea and concept was to use 2-part silicone and make a wristband in silicone. The material was mainly chosen because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
+The first idea and concept was to use 2-part silicone and make a wristband in silicone. The material was mainly chosen because of its flexibility. A 2-part silicone is usually used as follows to create mould: <br/>
 1-	3D design an object to copy<br/>
 2-	Print the object and place it in a box<br/>
-3-	Pour the 2 part silicone in the box and let rest<br/>
+3-	Pour the 2 part silicone in the box and let it rest<br/>
 4-	After the specified time, remove the 3D printed object to obtain a mould in silicone<br/>
 5-	Finally, pour resin into the mould and you can duplicate the object as many time as you want<br/>  
 The design idea was different from the classic process described above, the final product is made of silicone and the mould is 3D printed. The process is more simple and is as follows:<br/>
