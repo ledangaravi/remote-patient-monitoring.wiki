@@ -3,7 +3,7 @@
 
 
 **Design 1**<br/><br/>
-The first idea and concept was to use 2-part silicone and make a wristband in silicone, mainly because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
+The first idea and concept was to use 2-part silicone and make a wristband in silicone. The material was mainly chosen because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
 1-	3D design an object to copy<br/>
 2-	Print the object and place it in a box<br/>
 3-	Pour the 2 part silicone in the box and let rest<br/>
@@ -14,17 +14,40 @@ The design idea was different from the classic process described above, the fina
 2-	Print the mould<br/>
 3-	Pour the 2 part silicone into the mould <br/>
 4-	After the specified time, remove the silicone<br/>  
-The first design was created at a very early stage and is a very idyllic design as it was made before knowing the PCB dimensions. The mould is just a strap adjustable using small notches and contains a space for the PCB.<br/>
-![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/Mold1View.PNG)
-![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/Mold1ViewZoomed.PNG)
-![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould1together.PNG)
+
+The silicone used was PlastiGel 25. This silicone was chosen because of its quite fast demould time, only one hour and a relatively long pour time of five minutes. The additional criterion was the simplicity of the ratio mix, this silicone is 1A:1B meaning that the same amount of part A and part B needs to be mixed to create the final silicone.  
+The silicon is depicted in the following image:  
+<img src="https://rpmsupplies.com/wp-content/uploads/2018/02/PLATSIL-25.jpg" alt="First design" width="500" />
+
+The first design was created at a very early stage and is a very idyllic design as it was made before knowing the PCB dimensions. It is more a concept. The mould is just a strap adjustable using small notches and contains a space for the PCB.<br/>
+The two part mould is as follows:  
+
+Part 1: the main "container"  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/Mold1View.PNG" alt="First design" width="450" />
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/Mold1ViewZoomed.PNG" alt="First design" width="450" />  
+
+Part 2: the lid  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould1lid.PNG" alt="First design" width="450" />
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould1lid2.PNG" alt="First design" width="450" />  
+
+The two parts can be assembled this way:  
+
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould1together.PNG" alt="First design" width="450" />
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould1togetherBottom.PNG" alt="First design" width="450" />  
+
 This design was obviously rejected and updated to a next version because there were not enough space for the PCBs, NFC tag and USB-C connector. <br/>
-The notches design was abandoned for its lack of adjustability and was replaced by Velcro to ensure a complete and reliable touch between the skin and the components cited above.  
+The notches design was abandoned for its lack of adjustability and was replaced by Velcro to ensure a complete and reliable contact between the skin and the components cited above. In addition it ensures that the wristband don't fall.  
 
 **Design 2**  
-The mould idea was kept and the components were added to the mould to have an idea of the space needed for each component and the placement. As said before, the notches were deleted and replaced by space to glue Velcro.  
-![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould2-2.PNG)
-This design has the advantage to be very narrow with only 25mm width. But the main issues were about the length. Indeed, PCB, Battery and Peltier module are not flexible and therefore will be straight. The wrist can be seen as an ellipsoid but with a deeper look, it can be seen as a mix between a parallelepiped and an ellipsoid the two opposite length have the same size and straight and the other two opposites are curved. So, only the two length can accommodate components since they are curved like a parallelepiped with 2 curved sides. 
+The mould idea was kept and the components were added to the mould to have an idea of the space needed for each component and the placement. As said before, the notches were deleted and replaced by space to glue the Velcro.  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould2-2.PNG" alt="First design" width="450" />
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould2.PNG" alt="First design" height="450" />  
+
+This design has the advantage to be very narrow with only 25mm width. But the main issues were about the length. 
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould2dimensions.PNG" alt="First design" width="450" />
+
+
+Indeed, PCB, Battery and Peltier module are not flexible and therefore will be straight. The wrist can be seen as an ellipsoid but with a deeper look, it can be seen as a mix between a parallelepiped and an ellipsoid the two opposite length have the same size and straight and the other two opposites are curved. So, only the two length can accommodate components since they are curved like a parallelepiped with 2 curved sides. 
 The flat part of the wrist (length A) is around 50mm, and by this consideration we realised that a narrow design imply two very long sides of the wristband (top and bottom) and that the two of them are largely greater than 50mm. The wristband needs to be made wider to reduce the length on both sides. Also, the silicone surrounding each component was so thin that by curving it (while wearing), it would have broken and the components would have slide outside of the wristband. In addition to that, the distance between the power PCB and the battery was too much and needed to be reduced. Finally, the design didn’t take care of the Bluetooth antenna.
 
 **Design 3**  
