@@ -1,5 +1,6 @@
 **Basic challenges of the wearable industry**
-One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible. The wearable also needs to be non-invasive.
+One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible.
+The wearable also needs to be non-invasive.
 -	Small: 
 The wearable needs to be part of the body, like an add-on that doesn’t affect your everyday life. For this, a small device is necessary. If too big, the wearable may impede classic movement such as putting a shirt.
 -	Light: 
