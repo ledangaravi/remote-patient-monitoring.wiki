@@ -102,12 +102,14 @@ The sensor module was designed and printed as below:
 
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould5sensor.PNG" alt="sensor design" width="450" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould5sensor2.PNG" alt="sensor design2" width="450" />  
+
 The sensor module is almost a square with two lateral holes to link using the elastic fabric. It also doesn’t have any covering on the skin direction to let the sensor be in direct contact with the skin.  
 
 
 The power Module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould5power.PNG" alt="sensor design2" width="450" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould5power2.PNG" alt="sensor design2" width="450" />  
+
 The power module is split in two stages. The disposition is clear in the following sliced image:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould5powerSLICED.PNG" alt="sensor design2" width="450" />   
 
@@ -116,7 +118,14 @@ This design was a very great progress in terms of dimensions. However, the tip t
  
 **Design 6**  
 The sixth design has some new features:
-Spaces for the wires to go from the power to the sensor PCB, and space the battery and Peltier to connect to the power PCB. The separation between the two stages was replaced by small tips on the corners to hold the PCB. By adding space for the wires connecting the two PCBs, the hole for the fabric were cut in two. The Peltier module is sliding into the part and hold in place thanks to the pressure from the sides of the part on the heatsink. The heatsink in completely exposed to the air expect for 3 sides. 
-  
+Spaces for the wires to go from the power to the sensor PCB, and space the battery and Peltier to connect to the power PCB. The separation between the two stages was replaced by small tips on the corners to hold the PCB. By adding space for the wires connecting the two PCBs, the hole for the fabric were cut in two. The Peltier module is sliding into the part and hold in place thanks to the pressure from the sides of the part on the heatsink. The heatsink in completely exposed to the air expect for 3 sides.  
+
+The power module:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould6power.PNG" alt="pow" width="450" />  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould6power2.PNG" alt="sensor design2" width="450" /> 
+
+The sensor module:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould6sensor.PNG" alt="sensor design2" width="450" />  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould6sensor2.PNG" alt="sensor design2" width="450" /> 
 
 This design was kept as the final design. It is very light, thin and particularly comfortable. 
