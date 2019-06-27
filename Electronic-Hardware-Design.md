@@ -45,8 +45,8 @@ For the green light PPG the BH1792GLC sensor from ROHM was chosen. The reason fo
 **ADD LAYOUT**
 
 ## IR PPG Sensor
-For the IR light PPG sensor the MAX86141 analogue frontend was chosen.
-**[SIMON ADD REASONS FOR CHOOSING IT HERE]**. For the LEDs and photodiodes the recommended components were chosen where available, the unavailable components were replaced by devices with similar characteristics. The recommended components were obtained from a reference design[ref]. Regarding layout the guidelines in the datasheet were followed making sure that there is a separate plane for the ground of the sensor to minimize interference from other parts of the board as well as keeping the analogue frontend connections as short as possible while also keeping the sensor away from the rest of the components. The layout is shown on the figure below:
+For the IR light PPG sensor the MAX86141[[8]](#MAX86141) analogue frontend was chosen.
+This specific module from Maxim Integrated encorporates specific characteristics that mean the module performs significantly better than its counterparts, especially as a wrist device. Above all, is its high resolution 19-bit ADC which allows for a powerful signal-to-noise ratio. It also exhibits ultra low power consumption - typically 10uA when sampling at 25Hz. There is also a built-in FIFO for local storage that can be pre-processed for SpO2 calculations in the micro-controller. For the LEDs and photodiodes the recommended components were chosen where available, the unavailable components were replaced by devices with similar characteristics. The recommended components were obtained from a reference design[ref]. Regarding layout the guidelines in the datasheet were followed making sure that there is a separate plane for the ground of the sensor to minimize interference from other parts of the board as well as keeping the analogue frontend connections as short as possible while also keeping the sensor away from the rest of the components. The layout is shown on the figure below:
 
 **ADD LAYOUT**
 
@@ -73,3 +73,5 @@ Download [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/ma
 <a name="LSM6DSL">7</a>: [LSM6DSL Datasheet](https://www.st.com/resource/en/datasheet/lsm6dsl.pdf)
 
 <a name="LSM6DS33">8</a>: [LSM6DS33 Datasheet](https://www.st.com/resource/en/datasheet/lsm6ds33.pdf)
+
+<a name="MAX86141>9</a>: [MAX86141 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX86140.pdf)
