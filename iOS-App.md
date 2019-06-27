@@ -3,7 +3,7 @@
 This page provides the documentation for the iOS app of Patient24. All relevant resources can be accessed through the blue links.
 
 
-* #### [Technical Implementation](#technical-implementation)
+* #### [Graphical User Interface](#Graphical-User-Interface)
     * [Main Activity](#main-activity)
 
 # Technical Implementation
