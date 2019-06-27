@@ -1,4 +1,4 @@
-# Basic Challenges of the Wearables Industry <br/>
+# Basic Challenges of the Wearables Industry<br/>
 One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible.<br/>
 The wearable also needs to be non-invasive.<br/>
 -	Small: <br/>
