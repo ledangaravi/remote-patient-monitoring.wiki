@@ -1,7 +1,7 @@
 Welcome to the Smartphone Application Wiki for Patient24.
 
 This section documents the design history as well as the technical implementation of both the iOS and Android App. 
-  * [[Functional Overview]]
+  * [[Functional Overview|Smartphone Applications#Functional Overview]]
   * [[App Design History]]
   * [[Android App]]
   * [[iOS App]]
