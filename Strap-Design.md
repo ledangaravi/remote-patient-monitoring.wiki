@@ -43,7 +43,7 @@ The silicone used was PlastiGel 25. This silicone was chosen because of its quit
 The silicon is depicted in the following image:  
 <img src="https://rpmsupplies.com/wp-content/uploads/2018/02/PLATSIL-25.jpg" alt="First design" width="500" />
 
-The first design was created at a very early stage and is a very idyllic design as it was made before knowing the PCB dimensions. It is more a concept. The mould is just a strap adjustable using small notches and contains a space for the PCB.<br/>
+The first design was created at a very early stage and is a very idyllic design as it was made before knowing the PCB dimensions. It is more of a concept. The mould is just a strap adjustable using small notches and contains a space for the PCB.<br/>
 The two part mould is as follows:  
 
 Part 1: the main "container"  
@@ -59,32 +59,32 @@ The two parts can be assembled this way:
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould1together.PNG" alt="First design" width="450" />
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould1togetherBottom.PNG" alt="First design" width="450" />  
 
-This design was obviously rejected and updated to a next version because there were not enough space for the PCBs, NFC tag and USB-C connector. <br/>
-The notches design was abandoned for its lack of adjustability and was replaced by Velcro to ensure a complete and reliable contact between the skin and the components cited above. In addition it ensures that the wristband don't fall.  
+This design was obviously rejected and updated to a next version because there was not enough space for the PCBs, NFC tag and USB-C connector. <br/>
+The notches design was abandoned for its lack of adjustability and was replaced by Velcro to ensure a complete and reliable contact between the skin and the components cited above. In addition it ensures that the wristband doesn't fall.  
 
 ## Design 2
 The mould idea was kept and the components were added to the mould to have an idea of the space needed for each component and the placement. As said before, the notches were deleted and replaced by space to glue the Velcro.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2-2.PNG" alt="First design" width="450" />
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2.PNG" alt="First design" width="450" />  
 
-This design has the advantage to be very narrow with only 25mm width. But the main issue was about the length as explained below.  
+This design has the advantage to be very narrow with a width of only 25mm. But the main issue was the length as explained below.  
  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2dimensions.PNG" alt="First design" width="450" />
 
-Indeed, PCBs, Battery and Peltier module are not flexible and therefore will be straight. The wrist is curved and can be seen as an ellipsoid but with a deeper look, it is more a mixture between a parallelepiped and an ellipsoid the two opposite length have the same size and are straight whereas the other two opposites sides are curved. So, only the two length can accommodate components since they are curved like a parallelepiped with 2 curved sides. This concept is illustrated in the image below.  
+Indeed, PCBs, Battery and Peltier module are not flexible and therefore will be straight. The wrist is curved and can be seen as an ellipsoid but with a deeper look, it is more of a mixture between a parallelepiped and an ellipsoid, the two opposite lengths have the same size and are straight whereas the other two opposites sides are curved. So, only the two lengths can accommodate components since they are curved like a parallelepiped with 2 curved sides. This concept is illustrated in the image below.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/wirst2.jpg" alt="First design" width="450" />  
 
 The flat part of the wrist (length A) is around 50mm, and by this consideration it was realised that a narrow design implies two very long sides that are greater than 50mm. The images below illustrated the measurement of the two "flat" sides.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2pelandpow.PNG" alt="First design" width="450" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2sens%20and%20batt.PNG" alt="First design" width="450" />  
 
-The Peltier module and the Power PCB side by side is around 73mm long which is way more than te 50mm measured on the people writs, same for the sensor PCB and battery with a length of 80mm.  
+The Peltier module and the Power PCB side by side are around 73mm long which is way more than the 50mm measured on the people writs, same for the sensor PCB and battery with a length of 80mm.  
   
-The wristband needs to be made wider to reduce the length on both sides. Also, the silicone surrounding each component was so thin that by curving it (while wearing), it would have broken and the components would have slide outside of the wristband. In addition to that, the distance between the power PCB and the battery was too much and needed to be reduced. Finally, the design didn’t take care of the Bluetooth antenna on the sensor PCB and the NFC tag.
+The wristband needs to be made wider to reduce the length on both sides. Also, the silicone surrounding each component was so thin that by curving it (while wearing), it would have broken and the components would have slid out of the wristband. In addition to that, the distance between the power PCB and the battery was too much and needed to be reduced. Finally, the design didn’t take into account the Bluetooth antenna on the sensor PCB and the NFC tag.
 
 ## Design 3  
-The third design is quite similar to the second one expect that the sensor board was flipped and the battery and Peltier module are next to each other, both close to the Power PCB.  
-The mould is as follows: (the lid is simply a plate and is not included for brevity purposes)
+The third design is quite similar to the second one except that the sensor board was flipped and the battery and Peltier module are next to each other, both close to the power PCB.  
+The mould is as follows: (the lid is simply a plate and is not included for simplicity)
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould3.PNG" alt="Third design" width="450" />  
 
 This mould was 3D printed and the first silicone pouring was tried to realize the first prototype and appreciate the feeling of the silicone on the skin.  
@@ -92,7 +92,7 @@ This mould was 3D printed and the first silicone pouring was tried to realize th
 The videos and pictures bellow illustrate the process.  
 Mixing the two-part silicone:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mixingsilicone.gif" alt="First design" width="450" />  
-After pouring the silicone into the mould, the mould is closed and after more than one hour, the mould can be open and the silicone is ready.  
+After pouring the silicone into the mould, the mould is closed and after more than one hour, it can be opened and the silicone is ready.  
 Holding the mould:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/holdingmould3.png" alt="First design" width="300" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/holdingmould3-2.png" alt="First design" width="300" />  
@@ -102,7 +102,7 @@ Taking out the silicone:
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/openingsilicone.gif" alt="First design" width="450" />  
 
  
-The object was as expected and the mould process worked well. The main issue was that the silicone was quite heavy, this weight was due to the thickness of the wristband based on the PCBs dimensions with components. Also, it was noticed that when wrapping around the wrist, the silicone was cleaving on the narrow parts as predicted from the Design 2. The design felt quite bulky and in addition of that the contact with the skin was uncomfortable and the silicone was a bit sticky. It was decided to reduce significantly the area of contact between the skin and the silicone by introducing a new material: elastic fabric.  
+The object was as expected and the mould process worked well. The main issue was that the silicone was quite heavy, this weight was due to the thickness of the wristband based on the PCBs dimensions with components. Also, it was noticed that when wrapping around the wrist, the silicone was cleaving on the narrow parts as predicted from Design 2. The design felt quite bulky and in addition to that the contact with the skin was uncomfortable and the silicone was a bit sticky. It was decided to reduce significantly the area of contact between the skin and the silicone by introducing a new material: elastic fabric.  
 
 ## Design 4 
 The silicone part was split in two, one for the sensor board, and one for the power board, Peltier module and the battery. 
@@ -116,7 +116,7 @@ Sensor module mould: includes sensor PCB.
 
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould4sensor.PNG" alt="First design" width="450" />
 
-This design was printed and pour with silicone. The result was good, however, when trying to link the two modules together, the silicone couldn’t tolerate such a pression on the sides and broke. Therefore, this design was abandoned, and the silicone material was definitely abandoned due to its extreme flexibility that leads to a certain fragility and the sticky feeling on the skin.   
+This design was printed and pour with silicone. The result was good, however, when trying to link the two modules together, the silicone couldn’t tolerate such a pressure on the sides and broke. Therefore, this design was abandoned, and the silicone material was definitely abandoned due to its extreme flexibility that leads to a certain fragility and the sticky feeling on the skin.   
 
 
 ## Design 5 
@@ -127,22 +127,22 @@ The sensor module was designed and printed as below:
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould5sensor.PNG" alt="sensor design" width="450" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould5sensor2.PNG" alt="sensor design2" width="450" />  
 
-The sensor module is almost a square with two lateral holes to link using the elastic fabric. It also doesn’t have any covering on the skin direction to let the sensor be in direct contact with the skin.  
+The sensor module is almost a square with two lateral holes to link using the elastic fabric. It also doesn’t have any cover towards the skin to let the sensor be in direct contact with the skin.  
 
 
-The power Module:  
+The power module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould5power.PNG" alt="sensor design2" width="450" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould5power2.PNG" alt="sensor design2" width="450" />  
 
 The power module is split in two stages. The disposition is clear in the following sliced image:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould5powerSLICED.PNG" alt="sensor design2" width="450" />   
 
-On the right, the Peltier module is held by very tiny tips on both sides. The grid on top allows a good air flow from the heat sink to the outside. On the left, there is two stages, the lower one is for the battery and the top one is for the Power PCB and has some space on the side to allow the USB-C charger.
-This design was a very great progress in terms of dimensions. However, the tip that was holding the Peltier modules were too small and can’t be printed. Increase the width of those tips would have let a space between the skin and the Peltier module too important to conduct a significant amount of heat. And the grid on top was believed to be too big and without enough exposition to the air for the heat sink. Also, the separation between the two stages was printed with support and almost impossible to remove. Some spaces for the wires of the battery and Peltier were missing so needs to be added.  
+On the right, the Peltier module is held by very tiny tips on both sides. The grid on top allows a good air flow from the heat sink to the outside. On the left, there are two stages, the lower one is for the battery and the top one is for the Power PCB and has some space on the side to allow the USB-C charger.
+This design was a very great progress in terms of dimensions. However, the tip that was holding the Peltier modules was too small and couldn't be printed. Increasing the width of those tips would have let a space between the skin and the Peltier module too important to conduct a significant amount of heat. And the grid on top was believed to be too big and without enough exposure to the air for the heat sink. Also, the separation between the two stages was printed with support and almost impossible to remove. Some spaces for the wires of the battery and Peltier were missing so needed to be added.  
  
 ## Design 6 
 The sixth design has some new features:
-Spaces for the wires to go from the power to the sensor PCB, and space the battery and Peltier to connect to the power PCB. The separation between the two stages was replaced by small tips on the corners to hold the PCB. By adding space for the wires connecting the two PCBs, the hole for the fabric were cut in two. The Peltier module is sliding into the part and hold in place thanks to the pressure from the sides of the part on the heatsink. The heatsink in completely exposed to the air expect for 3 sides.  
+Spaces for the wires to go from the power to the sensor PCB, and space for the battery and Peltier to connect to the power PCB. The separation between the two stages was replaced by small tips on the corners to hold the PCB. By adding space for the wires connecting the two PCBs, the hole for the fabric was cut in two. The Peltier module is sliding into the part and holding it in place thanks to the pressure from the sides of the part on the heatsink. The heatsink is completely exposed to the air on the top.  
 
 The power module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould6power.PNG" alt="pow" width="450" />  
@@ -155,13 +155,13 @@ The sensor module:
 This design was kept as the final design. It is very light, thin and particularly comfortable. 
 
 The drawings are available below:  
-The Power module:  
+The power module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="800" />  
-The Sensor module:  
+The sensor module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/SENSORMODULEP24.PNG" alt="sensor design2" width="800" /> 
 
 ## Sewing the strap and final product
-The strap was sewed to the two modules. One side of the strap has a lining to integrate the NFC tag and the wires that goes from one module to the other. The other side is an adjustable velcro that allows to fit all the wrists. The fabric covers the entire sensor module.  
+The strap was sewed to the two modules. One side of the strap has a lining to integrate the NFC tag and the wires that go from one module to the other. The other side is an adjustable velcro that allows to fit all wrist sizes. The fabric covers the entire sensor module.  
 The velcro was sewed to the fabric and then the fabric to the module. The video below shows the sewing of the velcro on the fabric.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/sewing.gif" alt="First design" width="450" />  
 The final wristband without the PCB is in the figure below:  
