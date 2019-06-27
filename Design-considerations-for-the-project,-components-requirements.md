@@ -10,4 +10,5 @@ Sensor PCB	20	40	4<br/>
 Power PCB	20	30	2<br/>
 Battery	20	26	3.8<br/>
 Peltier	15	15	3.8<br/>
-Heat Sink for Peliter	15	15	2.5<br/>
+Heat Sink for Peliter	15	15	2.5<br/>*
+NEED TO REPLACE IT WITH A PROPER TABLE
