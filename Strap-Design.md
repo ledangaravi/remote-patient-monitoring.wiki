@@ -156,9 +156,9 @@ This design was kept as the final design. It is very light, thin and particularl
 
 The drawings are available below:  
 The power module:  
-<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="800" />  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="900" />  
 The sensor module:  
-<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/SENSORMODULEP24.PNG" alt="sensor design2" width="800" /> 
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/SENSORMODULEP24.PNG" alt="sensor design2" width="900" /> 
 
 ## Sewing the strap and final product
 The strap was sewed to the two modules. One side of the strap has a lining to integrate the NFC tag and the wires that go from one module to the other. The other side is an adjustable velcro that allows to fit all wrist sizes. The fabric covers the entire sensor module.  
