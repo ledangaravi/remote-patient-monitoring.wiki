@@ -2,9 +2,9 @@
 
 ## Hardware
 ### [[Strap Design]]
-  * [[Basic challenges of the wearable industry]]
-  * [[Design considerations in terms of components]]
-  * [[Design history]]
+  * [[Basic Challenges of the Wearables Industry|Strap Design#Basic Challenges of the Wearables Industry]]
+  * [[Design Considerations and Component Requirements|Strap Design#Design Considerations and Component Requirements]]
+  * [[Design History|Strap Design#Design History]]
 
 ### [[Electronic Hardware Design]]
   * [[Power Board | Electronic Hardware Design#Power Board]]
