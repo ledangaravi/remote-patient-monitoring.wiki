@@ -12,7 +12,7 @@ The energy harvesting unit (EHU) consists of two parts: a Peltier module with a 
 
 The main challenge was the steering of the power path to make sure that the two charging and power supply circuits (EHU and CU)  do not conflict. To avoid conflict, the charging paths and the power paths needed to be separated. For this, the ADG884BRMZ[[3]](#ADG884BRMZ) analogue switch was chosen for having the lowest ON state resistance out of devices available from suppliers. The advantage of using an analogue switch is the high speed at which they can switch the two power paths while still having a short disconnect time, making sure that power only flows one way. The schematic of this circuit is shown on the figure below:
 
-**ADD SCHEMATIC**
+![](https://raw.githubusercontent.com/ledangaravi/remote-patient-monitoring/master/wiki/PCB/EHU.png)
 
 ## Charging Unit
 
@@ -21,9 +21,7 @@ The charging unit consists of two parts: a charge controller and a linear regula
 
 ## Battery Gauge
 
-The circuit of the battery gauge was adapted from the datasheet of the battery gauge IC, the MAX17048G[[6]](#MAX17048G) from Maxim Integrated. This component was chosen as it only requires one external component(apart from pull-up resistors) reducing the total occupied area as well as it consumes very little power while measuring the battery status with very high precision. During layout decisions, the considerations outlined in the datasheet were taken into account. The final schematic is shown on the figure below:
-
-**ADD SCHEMATIC**
+The circuit of the battery gauge was adapted from the datasheet of the battery gauge IC, the MAX17048G[[6]](#MAX17048G) from Maxim Integrated. This component was chosen as it only requires one external component(apart from pull-up resistors) reducing the total occupied area as well as it consumes very little power while measuring the battery status with very high precision. During layout decisions, the considerations outlined in the datasheet were taken into account.
 
 # Sensor Board
 
@@ -42,13 +40,13 @@ Photoplethysmography(PPG) is a measurement technique where the skin is illuminat
 
 For the green light PPG the BH1792GLC sensor from ROHM was chosen. The reason for this is threefold: both the LED driver and the photodiode components of the sensor are integrated into the IC as well as an optical filter. The first two points are important as these help saving board space as well as reduce noise from interference. The optical filter which is best in its class in terms of selectivity is essential as light around this wavelength is easily scattered under the skin and light from external sources can interfere with the measurements[Allen J](https://www.ncbi.nlm.nih.gov/pubmed/17322588). Regarding the choice of LEDs we have chosen a device with a forward voltage that is compatible with 3.3 V, the logic level used across the board while providing the highest illuminance at low currents out of the available LEDs. Regarding layout the LEDs were placed as close as possible to the photodiode so that most of the reflected light can be gathered by the photodiode hence the current of the LEDs can be kept low. The IC also contains an IR photodiode(without optical filter) for skin detection for which the LED was placed so that it aligns well with the skin. The final layout is shown on the figure below:
 
-**ADD LAYOUT**
+![](https://raw.githubusercontent.com/ledangaravi/remote-patient-monitoring/master/wiki/PCB/bh1792glc.png)
 
 ## IR PPG Sensor
 For the IR light PPG sensor the MAX86141[[9]](#MAX86141) analogue frontend was chosen.
 This specific module from Maxim Integrated encorporates specific characteristics that mean the module performs significantly better than its counterparts, especially as a wrist device. Above all, is its high resolution 19-bit ADC which allows for a powerful signal-to-noise ratio. It also exhibits ultra low power consumption - typically 10uA when sampling at 25Hz. There is also a built-in FIFO for local storage that can be pre-processed for SpO2 calculations in the micro-controller. For the LEDs and photodiodes the recommended components were chosen where available, the unavailable components were replaced by devices with similar characteristics. The recommended components were obtained from a reference design(available [here](https://datasheet.octopart.com/MAX86140EVSYS%23-Maxim-Integrated-datasheet-90961255.pdf)). Regarding layout the guidelines in the datasheet were followed making sure that there is a separate plane for the ground of the sensor to minimize interference from other parts of the board as well as keeping the analogue frontend connections as short as possible while also keeping the sensor away from the rest of the components. The layout is shown on the figure below:
 
-**ADD LAYOUT**
+![](https://raw.githubusercontent.com/ledangaravi/remote-patient-monitoring/master/wiki/PCB/max141.png)
 
 ## IMU
 The Inertial Measurement Unit (IMU) that was decided to be deployed was the LSM6DSL[[7]](#LSM6DSL) by STMicroelectronics. There were several reasons this specific IMU was chosen to particular advantage. Foremost, its low-power consumption of 0.4mA is noteworthy - less than half of its closest competitor, the LSM6DS33[[8]](#LSM6DSL)- also by STMicroelectronics. This meant the power budget at hand was not compromised beyond necessary. Its built-in pedometer algorithm meant a well-established methodology could be used without hassle - the threshold for a genuine _step_ was established through testing. In parallel, the IMU accelerator _x-, y-, z-_ values capability could be fed into the other sensor values' signal processing algorithms to reduce motion artefacts and tremors. Despite a lower FIFO storage space (4KB) compared to the LSM6DS33 (8KB), this was not a drawback for us thanks to its _Continuous Mode_ [5.4.3, [[7]](#LSM6DSL)], which meant delayed pre-processed values were consistently being fed into the micro-controller. 
