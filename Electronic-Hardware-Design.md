@@ -45,7 +45,7 @@ For the green light PPG the BH1792GLC sensor from ROHM was chosen. The reason fo
 **ADD LAYOUT**
 
 ## IR PPG Sensor
-For the IR light PPG sensor the MAX86141[[8]](#MAX86141) analogue frontend was chosen.
+For the IR light PPG sensor the MAX86141[[9]](#MAX86141) analogue frontend was chosen.
 This specific module from Maxim Integrated encorporates specific characteristics that mean the module performs significantly better than its counterparts, especially as a wrist device. Above all, is its high resolution 19-bit ADC which allows for a powerful signal-to-noise ratio. It also exhibits ultra low power consumption - typically 10uA when sampling at 25Hz. There is also a built-in FIFO for local storage that can be pre-processed for SpO2 calculations in the micro-controller. For the LEDs and photodiodes the recommended components were chosen where available, the unavailable components were replaced by devices with similar characteristics. The recommended components were obtained from a reference design[ref]. Regarding layout the guidelines in the datasheet were followed making sure that there is a separate plane for the ground of the sensor to minimize interference from other parts of the board as well as keeping the analogue frontend connections as short as possible while also keeping the sensor away from the rest of the components. The layout is shown on the figure below:
 
 **ADD LAYOUT**
