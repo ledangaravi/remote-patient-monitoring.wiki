@@ -63,3 +63,5 @@ Welcome to the Patient24 wiki.
 ## [[Sustainability Report]]
 
 ## [[Ethical Consequences Report]]
+
+[Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
