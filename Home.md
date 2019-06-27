@@ -64,4 +64,4 @@ Welcome to the Patient24 wiki.
 
 ## [[Ethical Consequences Report]]
 
-[Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
+![Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
