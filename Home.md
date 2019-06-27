@@ -3,7 +3,7 @@ Welcome to the Patient24 wiki.
 
 ### [Promotional Video](https://www.youtube.com/watch?v=plrVBWvTG4c) as shown at the Hackbooth, 13th June 2019.
 
-[![Promotional Video](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Branding/promo_video_screenshot.png)](https://www.youtube.com/watch?v=plrVBWvTG4c)
+[![Promotional Video](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/promo_video_screenshot.png)](https://www.youtube.com/watch?v=plrVBWvTG4c)
 
 # ToDo List
 * Full design history from concept to implementation and build 
