@@ -8,7 +8,7 @@ To interface with the BH1792GLC sensor it is connected to the I2C Bus. In line w
 
 After enough samples have been gathered an interrupt is triggered to process the raw PPG signal. The processing algorithm consists of two major steps: applying a Finite Impulse Response(FIR) filter and a Discrete Wavelet Transform (DWT). The FIR filter is relying on the built-in filtering capabilities of the Cortex-M4 architecture. The filter was designed to be a band pass filter for the band between 0.4Hz and 4Hz as this is the main band of interest for such signals[[1]](#freq_band). The DWT was adapted from an already existing implementation based on Daubechies-4 (db4) wavelets as it has been shown that these family of wavelets are superior for PPG analysis[[2]](#DB4)[[3]](#ian_kaplan). After the DWT was calculated the 4 highest power detail components were selected and the inverse transform was applied so that only important components of the PPG complex are extracted. The algorithm is demonstrated on the figure below where the orange signal is the raw output of the PPG sensor while the blue signal is the processed version:
 
-**ADD FIGURE**
+![](https://raw.githubusercontent.com/ledangaravi/remote-patient-monitoring/master/wiki/Software/signals.png)
 
 ## MAX17048 - Battery Gauge
 
