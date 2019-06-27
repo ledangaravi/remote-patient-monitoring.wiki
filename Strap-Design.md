@@ -1,4 +1,4 @@
-# Basic challenges of the wearable industry <br/>
+# Basic Challenges of the Wearables Industry <br/>
 One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible.<br/>
 The wearable also needs to be non-invasive.<br/>
 -	Small: <br/>
@@ -8,7 +8,7 @@ A very important aspect in a wearable is the weight. An excessive weight may aff
 -	Adjustable: <br/>
 Every wrist is different in terms of dimensions. Some wrists are extremely wide and some very narrow, in addition of that, the diameter of the wrist is very variable. The adjustable aspect of the wristband is therefore a key challenge. The adjustable aspect will be more detailed below.<br/><br/>
 
-# Design considerations for the project, components requirements  
+# Design Considerations and Component Requirements  
 To begin, the wristband is mostly for elderly people, this group is known to have difficulties with complicated technologies so the object needs to be simple to put and simple to use.   
 The wearable is located on the wrist, it is a wristband.  
 The two main constraints of the design are the components that need to have direct contact with the skin: the Peltier module, the blood oxygen sensor and the green light PPG sensor. The other constraint is the location of the components. The two sensors (blood oxygen and PPG sensors) are located on the Sensor Board. They need to be located on the lower part of the wrist. The Peltier module is connected to the Power board and needs to have one side completely in contact with the skin to allow an important heat transfer.  
@@ -27,7 +27,7 @@ The dimensions of the parts are depicted in the table below:
 
 # Design History
 
-**Design 1**<br/><br/>
+## Design 1<br/><br/>
 The first idea and concept was to use 2-part silicone and make a wristband in silicone. The material was mainly chosen because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
 1-	3D design an object to copy<br/>
 2-	Print the object and place it in a box<br/>
@@ -63,7 +63,7 @@ The two parts can be assembled this way:
 This design was obviously rejected and updated to a next version because there were not enough space for the PCBs, NFC tag and USB-C connector. <br/>
 The notches design was abandoned for its lack of adjustability and was replaced by Velcro to ensure a complete and reliable contact between the skin and the components cited above. In addition it ensures that the wristband don't fall.  
 
-**Design 2**  
+## Design 2
 The mould idea was kept and the components were added to the mould to have an idea of the space needed for each component and the placement. As said before, the notches were deleted and replaced by space to glue the Velcro.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2-2.PNG" alt="First design" width="450" />
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould2.PNG" alt="First design" width="450" />  
@@ -83,7 +83,7 @@ The Peltier module and the Power PCB side by side is around 73mm long which is w
   
 The wristband needs to be made wider to reduce the length on both sides. Also, the silicone surrounding each component was so thin that by curving it (while wearing), it would have broken and the components would have slide outside of the wristband. In addition to that, the distance between the power PCB and the battery was too much and needed to be reduced. Finally, the design didn’t take care of the Bluetooth antenna on the sensor PCB and the NFC tag.
 
-**Design 3**  
+## Design 3  
 The third design is quite similar to the second one expect that the sensor board was flipped and the battery and Peltier module are next to each other, both close to the Power PCB.  
 The mould is as follows: (the lid is simply a plate and is not included for brevity purposes)
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/mould3.PNG" alt="Third design" width="450" />  
@@ -105,7 +105,7 @@ Taking out the silicone:
  
 The object was as expected and the mould process worked well. The main issue was that the silicone was quite heavy, this weight was due to the thickness of the wristband based on the PCBs dimensions with components. Also, it was noticed that when wrapping around the wrist, the silicone was cleaving on the narrow parts as predicted from the Design 2. The design felt quite bulky and in addition of that the contact with the skin was uncomfortable and the silicone was a bit sticky. It was decided to reduce significantly the area of contact between the skin and the silicone by introducing a new material: elastic fabric.  
 
-**Design 4**  
+## Design 4 
 The silicone part was split in two, one for the sensor board, and one for the power board, Peltier module and the battery. 
 The following images illustrate the moulds and the holding of the mould poured with silicone.  
 
@@ -120,7 +120,7 @@ Sensor module mould: includes sensor PCB.
 This design was printed and pour with silicone. The result was good, however, when trying to link the two modules together, the silicone couldn’t tolerate such a pression on the sides and broke. Therefore, this design was abandoned, and the silicone material was definitely abandoned due to its extreme flexibility that leads to a certain fragility and the sticky feeling on the skin.   
 
 
-**Design 5**  
+## Design 5 
 The 2 modules idea linked together by elastic fabric was kept and the modules were now 3D printed using PLA (polyactic acid), an alternative to pollutant plastic that can be made from corn, cassava, sugarcane …  
 
 The sensor module was designed and printed as below:  
@@ -141,7 +141,7 @@ The power module is split in two stages. The disposition is clear in the followi
 On the right, the Peltier module is held by very tiny tips on both sides. The grid on top allows a good air flow from the heat sink to the outside. On the left, there is two stages, the lower one is for the battery and the top one is for the Power PCB and has some space on the side to allow the USB-C charger.
 This design was a very great progress in terms of dimensions. However, the tip that was holding the Peltier modules were too small and can’t be printed. Increase the width of those tips would have let a space between the skin and the Peltier module too important to conduct a significant amount of heat. And the grid on top was believed to be too big and without enough exposition to the air for the heat sink. Also, the separation between the two stages was printed with support and almost impossible to remove. Some spaces for the wires of the battery and Peltier were missing so needs to be added.  
  
-**Design 6**  
+## Design 6 
 The sixth design has some new features:
 Spaces for the wires to go from the power to the sensor PCB, and space the battery and Peltier to connect to the power PCB. The separation between the two stages was replaced by small tips on the corners to hold the PCB. By adding space for the wires connecting the two PCBs, the hole for the fabric were cut in two. The Peltier module is sliding into the part and hold in place thanks to the pressure from the sides of the part on the heatsink. The heatsink in completely exposed to the air expect for 3 sides.  
 
@@ -161,7 +161,7 @@ The Power module:
 The Sensor module:  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/SENSORMODULEP24.PNG" alt="sensor design2" width="800" /> 
 
-**Sewing the strap and final product**  
+## Sewing the strap and final product
 The strap was sewed to the two modules. One side of the strap has a lining to integrate the NFC tag and the wires that goes from one module to the other. The other side is an adjustable velcro that allows to fit all the wrists. The fabric covers the entire sensor module.  
 The velcro was sewed to the fabric and then the fabric to the module. The video below shows the sewing of the velcro on the fabric.  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/strap%20design/sewing.gif" alt="First design" width="450" />  
