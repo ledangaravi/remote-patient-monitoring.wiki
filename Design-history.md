@@ -145,3 +145,4 @@ After adding the PCBs, Peltier module with heatsink, the battery and linked the 
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/blackstrap.png" alt="First design" width="400" />  
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/whiteandblackstrap.png" alt="First design" width="600" />  
 
+The final design meets all the requirements previously stated. It is light, narrow, adjustable to all wrists and the components are in direct contact with the skin where they needed to be.  
