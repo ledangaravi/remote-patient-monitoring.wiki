@@ -10,7 +10,7 @@
 
 The study uses a network of internet enabled devices installed in a person's home, in combination with artificial intelligence, to enable clinicians to remotely monitor their health round the clock. If the technology identifies a problem, an alert is triggered and followed up by a clinical monitoring team.' [[1]](#NHS)
 
-![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/TIHMhealthyhome.png)
+![](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/TIHMhealthyhome.png)
 [[2]](#Imperial) Macro-view of TIHM set-up
 ### Phase 1
 
