@@ -1,6 +1,8 @@
 Welcome to the Patient24 wiki.
 
-# About Patient24
+To jump straight into the documentation, navigate through the wiki using the table of contents in the sidebar. 
+
+## About Patient24
 Patient24 brings together newly released sensors and state-of-the-art self-charging technology to provide next generation remote patient monitoring.
 
 The Patient24 solution consists of a wearable device accompanied by an Android and an iOS application. Watch the [promotional video](https://www.youtube.com/watch?v=plrVBWvTG4c) below to learn more.
