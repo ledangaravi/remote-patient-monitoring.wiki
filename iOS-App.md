@@ -68,13 +68,18 @@ Hence if the button is tapped, a _MenuViewController_ appears on screen. The pur
 This Bluetooth Low Energy (BLE) implementation is based on apple’s Core Bluetooth module and resources are Apple’s [Core Bluetooth Programming Guide]( https://developer.apple.com/library/archive/documentation/NetworkingInternetWeb/Conceptual/CoreBluetooth_concepts/AboutCoreBluetooth/Introduction.html) and this [online tutorial](https://www.raywenderlich.com/231-core-bluetooth-tutorial-for-ios-heart-rate-monitor). The primary components are Centrals and Peripherals. Where a central is the object that receives date from a Bluetooth device (in this case the user’s phone), and a peripheral is the Bluetooth device that publishes data to be received by other devices. Simply said, once a central connects to a peripheral, the peripheral sends packets of data which are either services (specific function of device) or characteristics (provide more details about a service). For example, a service is heart rate, and a characteristic of the service is a hear rate measurement.
 The following is a summary of the functions of the Central and Peripheral in the Patient24 app as shown in the code at the end of [homeviewcontroller.swift]( https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Smartphone%20Apps/iOS/Full%20App/Shrine/HomeViewController.swift).
 
-# Central	
+** Central**
 
-The central functions are managed by a central manager (and delegate). The fist method is centralManagerDidUpdateState() which simply tracks and update the state of the central (for example: powered on). The next major function is for discovering peripherals; when the Bluetooth button in the app is tapped, central.scan() is called which scans for advertising peripherals (specially health related). Next, discovered peripherals are added to an array (list) from which the user can choose what device to connect to, as shown below:
- \\\\\\\\\\\\\\\\\\\\\\\
+The central functions are managed by a central manager (and delegate). The fist method is _centralManagerDidUpdateState()_ which simply tracks and update the state of the central (for example: powered on). The next major function is for discovering peripherals; when the Bluetooth button in the app is tapped, _central.scan()_ is called which scans for advertising peripherals (specially health related). Next, discovered peripherals are added to an array (list) from which the user can choose what device to connect to, as shown below:
+````swift 
+        case bloodOxygenCharacteristicCBUUID:
+            let characteristicData = characteristic.value
+            let byteArray = [UInt8](characteristicData!)
+            let bloodoxint = (Int(byteArray[0]) << 24) + (Int(byteArray[1]) << 16) + (Int(byteArray[2]) << 8) + Int(byteArray[3])
+            let bloodox = String(bloodoxint)
+````
 
-
-# Peripheral
+** Peripheral**
 
 Similarly, the peripheral functions the managed by a peripheral manager (or delegate). Once a central has connected to the peripheral, the peripheral manager delegate must discover the services offered by the device, the characteristics of that service as well as how to read the values of a characteristic. The following shows how blood oxygen is read after it has been received (is simply reads a 32 bit array from right to left):
 
