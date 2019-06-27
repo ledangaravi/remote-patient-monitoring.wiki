@@ -10,54 +10,5 @@ The Patient24 solution consists of a wearable device accompanied by an Android a
 [![Promotional Video](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/promo_video_screenshot.png)](https://www.youtube.com/watch?v=plrVBWvTG4c)
 
 ## Contact
+- For all enquiries do not hesitate to contact us [via email](mailto:jf1116@ic.ac.uk).
 ![Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
-- For all enquiries contact us [via email](mailto:jf1116@ic.ac.uk).
-
-# Table of Contents
-
-## Hardware
-### [[Strap Design]]
-
-### [[Electronic Hardware Design]]
-  * [[Power Board | Electronic Hardware Design#Power Board]]
-    * [[Energy Harvesting Unit | Electronic Hardware Design#Energy Harvesting Unit]]
-    * [[Charging Unit | Electronic Hardware Design#Charging Unit]]
-    * [[Battery Gauge | Electronic Hardware Design#Battery Gauge]]
-  * [[Sensor Board | Electronic Hardware Design#Sensor Board]]
-    * [[SoC | Electronic Hardware Design#SoC]]
-    * [[Green Light PPG Sensor | Electronic Hardware Design#Green Light PPG Sensor]]
-    * [[IR PPG Sensor | Electronic Hardware Design#IR PPG Sensor]]
-    * [[IMU | Electronic Hardware Design#IMU]]
-  * [[Bill of Materials | Electronic Hardware Design#Bill of Materials]]
-
-### [[Assembly and Testing]]
-  * [[PCB Assembly | Assembly and Testing#PCB Assembly]]
-  * [[Testing | Assembly and Testing#Testing]]
-
-## Embedded Software
-
-### [[Power management]]
-
-### [[Connectivity]]
-  * [[Bluetooth Low Energy | Connectivity#Bluetooth Low Energy]]
-  * [[Near-Field Communication | Connectivity#Near-Field Communication]]
-
-### [[Peripheral Drivers]]
-  * [[BH1792GLC - Green Light PPG | Peripheral Drivers#BH1792GLC - Green Light PPG]]
-  * [[MAX86141 - IR PPG | Peripheral Drivers#MAX86141 - IR PPG]]
-  * [[LSM6DSL - IMU | Peripheral Drivers#LSM6DSL - IMU]]
-  * [[MAX17048 - Battery Gauge | Peripheral Drivers#MAX17048 - Battery Gauge]]
-
-## [[Smartphone Applications]]
-  * [[App Design History]]
-  * [[Android App]]
-  * [[iOS App]]
-
-## [[Meetings and Conferences]]
-
-## [[Technology Integrated Health Management (TIHM)]]
-
-## [[Sustainability Report]]
-
-## [[Ethical Consequences Report]]
-
