@@ -1,6 +1,10 @@
 ## IMU
 The IMU uses a standard I2C protocol to communicate with a master device (here, the BT823). The inbuilt FIFO capability was used in _Continuous Mode_, whereby the FIFO is always being populated with raw _x-, y-, z-_ data values. These raw values are processed into buffers, taking into account the sensitivity chosen (_2g_) of the accelerometer.  This was chosen to be sampled at 26Hz (capable up to 6.6kHz). Temperature was also handled in a similar fashion. This specific output data rate was chosen since it is the necessary requirement for the pedometer algorithm to function correctly (i.e. both output data at 26Hz). The pedometer is triggered by a movement interrupt, which characterises a _step_, according to a relative threshold, which was established through relevant testing. The FIFO is not used for the pedometer as it is not necessary to do so in this interrupt mode. 
 
+## MAX17048 - Battery Gauge
+
+The battery gauge just like most of the other sensors connects to the I2C bus. There were two steps in interfacing with this device. First the battery specific parameters were written into the relevant registers, such as battery low voltage, high voltage, temperature compensation and discharge rate as well as safety limits. Second, the charge status of the battery was read out from the battery charge register. Since this process was quite simplistic and there is no need to reuse any part of this code no specific driver library was written for this peripheral. 
+
 ## Blood Oxygen Sensor
 This uses a standard SPI protocol to communicate with a master device (here, the BT823). The sensor was configured to use two LEDs - one of which IR and the other red. As recommended by Maxim Integrated, a sample rate of 25Hz was used with a 15.36mA drive current for both LEDs. Data is fed into a FIFO with interrupt handling, triggered once the FIFO has reached a full state of 128 samples. The raw values are processed into data buffers appropriately. 
 
