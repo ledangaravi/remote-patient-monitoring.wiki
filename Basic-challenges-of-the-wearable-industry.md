@@ -1,0 +1,8 @@
+**Basic challenges of the wearable industry**
+One of the most challenging aspect of the wearable industry is the design. A wearable needs to be small, narrow, adjustable and as light as possible. The wearable also needs to be non-invasive.
+-	Small 
+The wearable needs to be part of the body, like an add-on that doesn’t affect your everyday life. For this, a small device is necessary. If too big, the wearable may impede classic movement such as putting a shirt.
+-	Light 
+A very important point in a wearable is the weight. An excessive weight may affect everyday movement and may tire the wearer. In addition, the wearable location is the extremity of the arm, so the torque needed to move the mass is bigger than anywhere else on the arm.
+-	Adjustable
+Every wrist is different in terms of dimensions. Some wrists are extremely wide and some very narrow, in addition of that, the diameter of the wrist is very variable. The adjustable aspect of the wristband is therefore a key challenge. The adjustable aspect will be more detailed below.
