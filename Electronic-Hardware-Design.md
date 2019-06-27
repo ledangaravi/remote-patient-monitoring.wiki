@@ -74,4 +74,4 @@ Download [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/ma
 
 <a name="LSM6DS33">8</a>: [LSM6DS33 Datasheet](https://www.st.com/resource/en/datasheet/lsm6ds33.pdf)
 
-<a name="MAX86141>9</a>: [MAX86141 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX86140.pdf)
+<a name="MAX86141">9</a>: [MAX86141 Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX86140.pdf)
