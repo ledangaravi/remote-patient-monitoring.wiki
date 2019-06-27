@@ -30,6 +30,9 @@ The circuit of the battery gauge was adapted from the datasheet of the battery g
 The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG sensor, and IMU (including temperature).  
 
 ## SoC
+In order to reduce the number of components on the board, and simplify the design process an integrated BLE SoC module was chosen. The [Fanstel BT832](https://www.fanstel.com/bt832-1-1) with the [nRF52832](https://www.nordicsemi.com/Products/Low-power-short-range-wireless/nRF52832) chip was selected for its low power consumption (7.5 mA TX current consumption), fast processor (64 MHz), large RAM (64 KB) and flash (512 KB) size and NFC capability. While there are options available that outperform in certain categories, the nRF52832 strikes a good balance in the aspects that are important for this project. Additionally the large amount of documentation and support available from the Nordic forums is an invaluable advantage.
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/hardware/ble_modules.PNG"/>
+Comparison of low power BLE modules (from [Predictable Designs](https://predictabledesigns.com/review-of-bluetooth-low-energy-ble-solutions/))
 
 ## Photoplethysmography
 
