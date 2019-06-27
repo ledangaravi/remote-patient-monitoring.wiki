@@ -31,7 +31,9 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 
 ## SoC
 
+## Photoplethysmography
 
+Photoplethysmography(PPG) is a measurement technique where the skin is illuminated from close proximity and the reflected light is measured and analysed. Some of the health signals that can be extracted using this method are the Pulse wave[ref], blood oxygen levels(SpO and SpO2)[ref], and blood pressure[ref]. We have decided to use two different wavelengths one in the green regime(550nm) and one that is IR(920nm). The reason for this was the fact that many of the aforementioned health signals can only be extracted using either or both of these wavelengths. 
 
 ## Green Light PPG Sensor
 
