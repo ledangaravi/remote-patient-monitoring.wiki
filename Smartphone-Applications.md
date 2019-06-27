@@ -1,7 +1,7 @@
 Welcome to the Smartphone Application Wiki for Patient24.
 <p align="center">
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/smartphone%20applications/screen_record.gif" width="250" />
-</>
+</p>
 
 This section documents the design history as well as the technical implementation of both the iOS and Android App. 
   * [[Functional Overview|Smartphone Applications#Functional Overview]]
