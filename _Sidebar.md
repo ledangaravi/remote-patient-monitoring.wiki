@@ -1,5 +1,5 @@
 # Table of Contents
-
+## [[Home]]
 ## Hardware
 ### [[Strap Design]]
   * [[Basic Challenges of the Wearables Industry|Strap Design#Basic Challenges of the Wearables Industry]]
@@ -13,6 +13,7 @@
     * [[Battery Gauge | Electronic Hardware Design#Battery Gauge]]
   * [[Sensor Board | Electronic Hardware Design#Sensor Board]]
     * [[SoC | Electronic Hardware Design#SoC]]
+    * [[Photoplethysmography | Electronic Hardware Design#Photoplethysmography]]
     * [[Green Light PPG Sensor | Electronic Hardware Design#Green Light PPG Sensor]]
     * [[IR PPG Sensor | Electronic Hardware Design#IR PPG Sensor]]
     * [[IMU | Electronic Hardware Design#IMU]]
@@ -32,8 +33,8 @@
 
 ### [[Peripheral Drivers]]
   * [[BH1792GLC - Green Light PPG | Peripheral Drivers#BH1792GLC - Green Light PPG]]
-  * [[MAX86141 - IR PPG | Peripheral Drivers#MAX86141 - IR PPG]]
-  * [[LSM6DSL - IMU | Peripheral Drivers#LSM6DSL - IMU]]
+  * [[IMU | Peripheral Drivers#IMU]]
+  * [[Blood Oxygen Sensor | Peripheral Drivers#Blood Oxygen Sensor]]
   * [[MAX17048 - Battery Gauge | Peripheral Drivers#MAX17048 - Battery Gauge]]
 
 ## [[Smartphone Applications]]
