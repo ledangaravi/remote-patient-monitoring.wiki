@@ -9,16 +9,8 @@ The Patient24 solution consists of a wearable device accompanied by an Android a
 
 [![Promotional Video](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/promo_video_screenshot.png)](https://www.youtube.com/watch?v=plrVBWvTG4c)
 
-# ToDo List
-* Full design history from concept to implementation and build 
-* Record of meetings, requirements gathering and decisions taken 
-* Sources of code and materials used and fully documented 
-* Report of ethical consequences 
-* Sustainability report
-
-* Details of a set of suitable test results to confirm proper operation
-* Detailed and well organised enabling engineer to recall activities , and be of use as evidence in any potential legal dispute or exchange with 3rd party
-
+## The Team
+![Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
 
 # Table of Contents
 
@@ -68,4 +60,3 @@ The Patient24 solution consists of a wearable device accompanied by an Android a
 
 ## [[Ethical Consequences Report]]
 
-![Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
