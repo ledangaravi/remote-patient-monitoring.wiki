@@ -1,3 +1,6 @@
+**NEED TO ADD ALL PICTURES**
+
+
 **Design 1**<br/><br/>
 The first idea and concept was to use 2-part silicone and make a wristband in silicone, mainly because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
 1-	3D design an object to copy<br/>
