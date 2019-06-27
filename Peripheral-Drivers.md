@@ -21,6 +21,8 @@ Once the values are in data buffers, the values can be processed to calculate bl
 
 Naturally, the device needs to be configured with coefficient values. This is device-dependent; vast disparity in coefficient values is found between various Maxim Integrated blood oxygen sensing devices), and therefore requires significant clinical testing in order to be MHRA (or FDA) approved and verified. Guidelines of suitable testing methodologies are found [here](https://www.maximintegrated.com/en/app-notes/index.mvp/id/6845) where default coefficient values are conveniently provided for the MAX86141, without an optical shield. The clinical testing required for the device within the wearable, amongst other things, were unsurprisingly not within the scope of the project in the timeframe allocated.
 
-<a name="freq_band">1</a>: J. J. Carr and J. M. Brown, Introduction to Biomedical Equipment Technology, Prentice-Hall, Upper Saddle River, NJ, USA, 1998.
-<a name="DB4">2</a>: A. A. Fedotov, A. S. Akulova, and S. A. Akulov, “Applicability of multiresolution wavelet analysis for QRS-waves detection,” in Proceedings of the 2016 38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 3793–3796, IEEE, Orlando, FL, USA, 2016.
-<a name="ian_kaplan">3</a>: Kaplan, I. (n.d.). The Daubechies D4 Wavelet Transform. [online] Bearcave.com. Available at: http://bearcave.com/misl/misl_tech/wavelets/daubechies/index.html [Accessed 27 Jun. 2019].
+<a name="freq_band">[1]</a>: J. J. Carr and J. M. Brown, Introduction to Biomedical Equipment Technology, Prentice-Hall, Upper Saddle River, NJ, USA, 1998.
+
+<a name="DB4">[2]</a>: A. A. Fedotov, A. S. Akulova, and S. A. Akulov, “Applicability of multiresolution wavelet analysis for QRS-waves detection,” in Proceedings of the 2016 38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), pp. 3793–3796, IEEE, Orlando, FL, USA, 2016.
+
+<a name="ian_kaplan">[3]</a>: Kaplan, I. (n.d.). The Daubechies D4 Wavelet Transform. [online] Bearcave.com. Available at: http://bearcave.com/misl/misl_tech/wavelets/daubechies/index.html [Accessed 27 Jun. 2019].
