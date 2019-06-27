@@ -10,7 +10,7 @@ The Patient24 solution consists of a wearable device accompanied by an Android a
 [![Promotional Video](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/promo_video_screenshot.png)](https://www.youtube.com/watch?v=plrVBWvTG4c)
 
 ## Contact
-- For all enquiries do not hesitate to contact us [via email](mailto:jf1116@ic.ac.uk).
+- For all enquiries do not hesitate to [contact us via email](mailto:jf1116@ic.ac.uk).
 
 
 ![Team Photo](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/wiki/home/p24_team_photo.png)
