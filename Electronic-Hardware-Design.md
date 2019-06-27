@@ -35,6 +35,7 @@ The sensor board was divided into 4 modules: SoC, green light PPG sensor, IR PPG
 
 ## Green Light PPG Sensor
 
+For the green light PPG the BH1792GLC sensor from ROHM was chosen. The reason for this is threefold: both the LED driver and the photodiode components of the sensor are integrated into the IC as well as an optical filter. The first two points are important as these help saving board space as well as reduce noise from interference. The optical filter which is best in its class in terms of selectivity is essential as light around this wavelength is easily scattered under the skin and light from external sources can interfere with the measurements[ref]. Regarding the choice of LEDs we have chosen[insert LED name here] as its forward voltage is compatible with 3.3 V, the logic level used across the board while providing the highest illuminance at low currents out of the available LEDs. Regarding layout the LEDs were placed as close as possible to the photodiode so that most of the reflected light can be gathered by the photodiode hence the current of the LEDs can be kept low. The IC also contains an IR photodiode(without optical filter) for skin detection for which the LED was placed so that it aligns well with the skin. The final layout is shown on the figure below:
 
 
 ## IR PPG Sensor
