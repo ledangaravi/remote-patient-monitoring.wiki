@@ -1,6 +1,3 @@
-**NEED TO ADD ALL PICTURES, RE READ BCZ ENGLISH SO BAD PROBABLY AND DO FORMATTING**  
-**+ ADD SOME BULLSHIT ABOUT THE VELCRO ADJUSTABLE AND PUT SOME PICTURES OF FINAL REAL DESIGN WITH PCBS INSIDE AND ASK DANIEL FOR NICE PIC OF 3D (LEAFLET ONE IS ENOUGH ? ) **
-
 
 **Design 1**<br/><br/>
 The first idea and concept was to use 2-part silicone and make a wristband in silicone. The material was mainly chosen because of its flexibility. However, a 2-part silicone is usually used as follows to create mould: <br/>
@@ -129,3 +126,9 @@ The sensor module:
 <img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/mould6sensor2.PNG" alt="sensor design2" width="450" /> 
 
 This design was kept as the final design. It is very light, thin and particularly comfortable. 
+
+The drawings are available below:  
+The Power module:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/powPCB%2BpeletierbattVersion5flat.PNG" alt="sensor design2" width="600" />  
+The Sensor module:  
+<img src="https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Strap%20Design/SENSORMODULEP24.PNG" alt="sensor design2" width="450" /> 
