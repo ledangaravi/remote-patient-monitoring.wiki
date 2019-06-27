@@ -6,7 +6,7 @@ This page provides the documentation for the iOS app of Patient24. All relevant 
 * #### [Graphical User Interface](#Graphical-User-Interface)
     * [Main Activity](#main-activity)
 * #### [Bluetooth Backend](#bluetooth-backend)
-    * [Main Activity](#main-activity)
+    * [Peripheral](#peripheral)
     * [Main Activity](#main-activity)
 * #### [Graphical User Interface](#Graphical-User-Interface)
 
