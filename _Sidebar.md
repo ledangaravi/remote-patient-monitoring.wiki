@@ -29,10 +29,10 @@
   * [[Near-Field Communication | Connectivity#Near-Field Communication]]
 
 ### [[Peripheral Drivers]]
-  * [[BH1792GLC - Green Light PPG | Peripheral Drivers#BH1792GLC - Green Light PPG]]
   * [[IMU | Peripheral Drivers#IMU]]
-  * [[Blood Oxygen Sensor | Peripheral Drivers#Blood Oxygen Sensor]]
+  * [[BH1792GLC - Green Light PPG | Peripheral Drivers#BH1792GLC - Green Light PPG]]
   * [[MAX17048 - Battery Gauge | Peripheral Drivers#MAX17048 - Battery Gauge]]
+  * [[Blood Oxygen Sensor | Peripheral Drivers#Blood Oxygen Sensor]]
 
 ## [[Smartphone Applications]]
   * [[App Design History]]
