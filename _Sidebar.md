@@ -17,11 +17,8 @@
     * [[Green Light PPG Sensor | Electronic Hardware Design#Green Light PPG Sensor]]
     * [[IR PPG Sensor | Electronic Hardware Design#IR PPG Sensor]]
     * [[IMU | Electronic Hardware Design#IMU]]
+  * [[PCB Assembly | Electronic Hardware Design#PCB Assembly]]
   * [[Bill of Materials | Electronic Hardware Design#Bill of Materials]]
-
-### [[Assembly and Testing]]
-  * [[PCB Assembly | Assembly and Testing#PCB Assembly]]
-  * [[Testing | Assembly and Testing#Testing]]
 
 ## Embedded Software
 
