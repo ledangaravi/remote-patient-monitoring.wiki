@@ -62,7 +62,7 @@ The key points when laser cutting the stencils:
 * reduce the solder mask layer size to 80% compared to the pad size
 * further reduce the large ground planes under the chips
 * shrink small pitch pin pads from rectangles to lines
-* use raster mode for larger, well spaced pads (resistors, capacitors,etc.) - burns the material away and does not leave small bump along the edges
+* use raster mode for larger, well spaced pads (resistors, capacitors,etc.) - burns the material away and does not leave small bumps along the edges
 * flip the image before cutting - ensures that the small bumps along the cuts are facing upwards when applying the paste
 * laser cutter settings for [VLS3.50](https://www.ulsinc.com/products/platforms/vls3-50):
   * vector cut: 50% power, 100% speed
@@ -70,7 +70,7 @@ The key points when laser cutting the stencils:
 
 To ease the assembly process a [holding bracket](https://github.com/ledangaravi/remote-patient-monitoring/tree/master/PCB/bracket) was laser-cut to hold the boards in place while applying the paste. The bottom piece contains a cut-out for the components on the bottom side of the sensor board.
 
-The board is then pasted and populated with the components and finally placed in the reflow oven. Preheat to 160°C for 3 minutes, increase to 247°C for 2 minutes and finally a slow 3 minute cool-down to 210°C. For the two sided sensor board, the side facing the skin is soldered first, with the exception of the large LEDs and photo diodes. These can not take the temperature and due to their size might fall of when the the board is flipped and the other side is being soldered in the oven. These components need to be hand soldered at the end.
+The board is then pasted and populated with the components and finally placed in the reflow oven. Preheat to 160°C for 3 minutes, increase to 247°C for 2 minutes and finally a slow 3 minute cool-down to 120°C. For the two sided sensor board, the side facing the skin is soldered first, with the exception of the large LEDs and photo diodes. These can not take the temperature and due to their size might fall of when the the board is flipped and the other side is being soldered in the oven. These components need to be hand soldered at the end.
 
 # Bill of Materials
 Download [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Bill%20of%20Materials.xlsx) the list of components required and the scalability available when buying in large quantities. Under economies of scale conditions, there is a reduction of total cost by 49.4%.
