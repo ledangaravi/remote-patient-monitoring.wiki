@@ -40,6 +40,6 @@ For the demo the device has been set up to disconnect any current connections an
 
 A URI Record linking to the [Patient 24 website](http://www.patient24.xyz/home) is included for iOS devices. An [Apple Universal Link](https://developer.apple.com/ios/universal-links/) could be used to launch the iOS app, however this requires an expensive Apple Developer licence, which is over the budget of this project.
 
-The Android Application Record allows to launch the our Android app when the phone is brought close to the tag. If the app is not yet installed, it automatically redirects to the [Google Play Store](https://play.google.com/store/apps/details?id=com.frieling.android.Patient24App).
+The Android Application Record allows to launch our Android app when the phone is brought close to the tag. If the app is not yet installed, it automatically redirects to the [Google Play Store](https://play.google.com/store/apps/details?id=com.frieling.android.Patient24App).
 
 In the future the NFC functionality can be extended to include secure Out Of Band (OOB) pairing and bonding. 
