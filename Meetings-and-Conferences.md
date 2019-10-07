@@ -22,7 +22,7 @@ The team attended this conference as part of the Ruislip & Ickenham deployment o
 
 The team with a statue of Isambard Kingdom Brunel at the Brunel University Campus.
 
-## [TIHM Showcase Event](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf) 
+## [TIHM Showcase Event](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/tihmshowcase.docx) 
 ### Friday 31st May 2019, 10:30 - 14:00
 ### University of Surrey
 
