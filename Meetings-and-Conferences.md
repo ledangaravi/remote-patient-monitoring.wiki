@@ -37,5 +37,3 @@ There were a series of speakers (including Professor Helen Rostill: Director of 
 Additionally, the team met with dementia patients and carers who were part of Phase 1 of TIHM and it was beneficial to discuss how a wrist wearable device would fit into their lifestyles and daily routines. The carers found taking regular measurements cumbersome, and a device that could consistently measure vital signs was of great value. 
 
 Private discussions with the technical team at University of Surrey after the conference were promising, showing interest and content in allowing the team to test the Patient24 device in the living lab, in conjunction with the other biomarkers currently being deployed. This would be a first step in seeking clinical approval for the device.
-
-For the full programme of the event including speaker profiles, attendees, and presentation summaries, click [here](https://github.com/ledangaravi/remote-patient-monitoring/blob/master/Showcase%20event%20programme.pdf).
